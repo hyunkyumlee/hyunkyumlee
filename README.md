@@ -10,9 +10,10 @@
 
 Java/Spring 기반 웹 개발자를 목표로 학습하고 프로젝트를 쌓고 있는 이현겸입니다.
 
-- Java, Spring, JSP/Servlet, Database 중심의 웹 애플리케이션 개발을 학습 중입니다.
+- 부천대학교 컴퓨터소프트웨어과를 졸업했으며, 에이콘아카데미 자바 클라우드 풀스택 웹 개발자 양성 과정을 수료했습니다.
+- Java, Spring, JSP/Servlet, Database 중심의 웹 애플리케이션 개발을 학습했습니다.
 - 요구사항 분석, 데이터 흐름 이해, 서비스 계층 분리, 팀 프로젝트 리딩 경험을 강점으로 가져가고 있습니다.
-- 에이콘아카데미 Java 백엔드 개발자 양성 과정에서 AWS, Docker, Kubernetes, GitHub Actions까지 함께 다루고 있습니다.
+- 에이콘아카데미 Java 백엔드 개발자 양성 과정에서 AWS, Docker, Kubernetes, GitHub Actions 등 CI/CD 파이프라인을 구축하고 활용했습니다.
 - AI Agent Harness 구축, LLM Wiki을 응용한 로컬 뇌 검색 서비스 자작 등 AI를 활용한 사이드 프로젝트 또한 경험 및 활용하고 있습니다.
 
 [![이력서](https://img.shields.io/badge/-%EC%9D%B4%EB%A0%A5%EC%84%9C-2563EB?style=for-the-badge&logo=html5&logoColor=white)](https://hyunkyumlee.github.io/hyunkyumlee/resume.html)
@@ -84,15 +85,15 @@ Java/Spring 기반 웹 개발자를 목표로 학습하고 프로젝트를 쌓�
 | Education | 부천대학교 컴퓨터소프트웨어과 |
 | Training | 에이콘아카데미 Java 백엔드 개발자 양성 과정 |
 | Strengths | Java/Spring, Database, 요구사항 분석, 팀 프로젝트 리딩 |
-| Award | 부천대학교 졸업작품 최우수상 |
+| Award | 부천대학교 졸업작품 최우수상, 에이콘아카데미 최종 프로젝트 최우수상 |
 | Certification | 정보처리산업기사 필기 |
 
 ## Projects
 
 | Project | Stack | Summary |
 |---|---|---|
+| [Acorn E-Learning](https://github.com/hyunkyumlee/Acorn-E-Learning) | Java, Spring, MySQL | 에이콘 E-학습터 최종 프로젝트 레포지토리입니다. 팀장으로 기획, 설계, 구현, 배포 등 프로젝트 전반과 팀원들의 업무 분담을 담당했습니다. [시연 영상](https://youtu.be/8a7laRKY914?si=jjjwUVRdAbQLrE9Y)|
 | [Managym](https://github.com/hyunkyumlee/managym) | Flutter, Firebase | 졸업작품 운동 앱. 팀장으로 PT 등록, 코칭, 채팅 등 운동 서비스 흐름을 구성했습니다. [발표 영상](https://youtu.be/eezuH4wDfOA?si=Q7UIiWDhBXQISogn)|
 | [StudyLog](https://github.com/SEUIL/acorncampus_studyLog) | Java, Servlet/JSP, Oracle, OpenAI API | 학습 기록 블로그 플랫폼. 댓글, 좋아요/싫어요, 신고 AJAX 흐름을 담당했습니다. |
-| [Acorn E-Learning](https://github.com/hyunkyumlee/Acorn-E-Learning) | Java, Spring, MySQL | 에이콘 E-학습터 최종 프로젝트 레포지토리입니다. 팀장으로 기획, 설계, 구현, 배포 등 프로젝트 전반과 팀원들의 업무 분담을 담당했습니다. [시연 영상](https://youtu.be/8a7laRKY914?si=jjjwUVRdAbQLrE9Y)|
 | [OOSASD](https://github.com/hyunkyumlee/OOSASD) | Java, UML, SRS/SDS | 엘리베이터형 자판기 시스템 요구사항 분석 및 객체지향 설계 문서화 프로젝트입니다. |
 | [Frontend Portfolio](https://github.com/hyunkyumlee/Frontend_Portfolio_HyunKyumLee) | HTML, CSS, JavaScript | 개인 웹 프론트엔드 포트폴리오 프로젝트입니다. |
