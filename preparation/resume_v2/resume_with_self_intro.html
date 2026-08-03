@@ -259,6 +259,18 @@
       margin-top: 12px;
     }
 
+    .managym-gallery figure {
+      text-align: center;
+    }
+
+    .managym-gallery img {
+      width: auto;
+      max-width: 100%;
+      max-height: 90mm;
+      margin: 0 auto;
+      object-fit: contain;
+    }
+
     figure {
       margin: 0;
       break-inside: avoid-page;
@@ -279,7 +291,7 @@
     }
 
     .self-introduction {
-      page-break-before: always;
+      page-break-before: auto;
     }
 
     .self-introduction article {
@@ -354,9 +366,12 @@
         margin-bottom: 14px;
       }
 
-      .portfolio,
-      .self-introduction {
+      .portfolio {
         break-before: page;
+      }
+
+      .self-introduction {
+        break-before: auto;
       }
 
       .project-detail {
@@ -366,6 +381,10 @@
       .portfolio-gallery img {
         max-height: 82mm;
         object-fit: contain;
+      }
+
+      .managym-gallery img {
+        max-height: 90mm;
       }
 
       a {
@@ -580,7 +599,7 @@
             <li>부천대학교 졸업작품 최우수상을 수상했습니다.</li>
           </ul>
 
-          <div class="portfolio-gallery" aria-label="Managym 점주 홈 화면과 역할별 기능 흐름">
+          <div class="portfolio-gallery managym-gallery" aria-label="Managym 점주 홈 화면과 역할별 기능 흐름">
             <figure>
               <img src="../../assets/managym-owner-home.png" alt="Managym 앱의 점주 홈 화면으로 수익 현황, 오늘의 업무, 근무자 관리 정보를 보여준다">
               <figcaption>실제 앱 점주 홈·수익·업무·근무자 관리</figcaption>
