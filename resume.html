@@ -3,28 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>이현겸 백엔드 개발자 이력서</title>
+  <title>이현겸 백엔드 개발자 이력서·자기소개서·포트폴리오</title>
   <style>
     :root {
-      --color-text: #1f2933;
-      --color-muted: #52606d;
-      --color-border: #d9e2ec;
-      --color-accent: #2f5d62;
-      --color-surface: #ffffff;
-      --font-family-base: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
-      --font-size-title: 25px;
-      --font-size-heading: 15px;
-      --font-size-subheading: 13px;
-      --font-size-body: 11px;
-      --font-size-small: 10px;
-      --line-height-body: 1.52;
-      --space-1: 4px;
-      --space-2: 8px;
-      --space-3: 12px;
-      --space-4: 16px;
-      --space-5: 20px;
-      --space-6: 24px;
-      --border-width: 1px;
+      --text: #1f2933;
+      --muted: #52606d;
+      --border: #d9e2ec;
+      --accent: #2f5d62;
+      --surface: #ffffff;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
     }
 
     @page {
@@ -38,48 +25,24 @@
 
     body {
       margin: 0;
-      color: var(--color-text);
-      background: var(--color-surface);
-      font-family: var(--font-family-base);
-      font-size: var(--font-size-body);
-      line-height: var(--line-height-body);
+      color: var(--text);
+      background: var(--surface);
+      font-family: var(--font);
+      font-size: 10.5px;
+      line-height: 1.52;
     }
 
     .resume {
       width: 100%;
-      max-width: 760px;
+      max-width: 780px;
       margin: 0 auto;
-      padding: var(--space-6) var(--space-5);
+      padding: 24px 20px;
     }
 
     header {
-      border-bottom: var(--border-width) solid var(--color-border);
-      padding-bottom: var(--space-4);
-      margin-bottom: var(--space-5);
-    }
-
-    .header-content {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: var(--space-4);
-    }
-
-    .header-text {
-      min-width: 0;
-    }
-
-    .photo-placeholder {
-      display: flex;
-      flex: 0 0 calc(var(--space-5) * 4);
-      align-items: center;
-      justify-content: center;
-      width: calc(var(--space-5) * 4);
-      height: calc(var(--space-5) * 5);
-      border: var(--border-width) solid var(--color-border);
-      color: var(--color-muted);
-      font-size: var(--font-size-small);
-      font-weight: 700;
+      margin-bottom: 20px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
     }
 
     h1,
@@ -91,22 +54,61 @@
     }
 
     h1 {
-      margin-bottom: var(--space-1);
-      font-size: var(--font-size-title);
+      margin-bottom: 4px;
+      font-size: 26px;
       line-height: 1.2;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.03em;
+    }
+
+    h2 {
+      margin-bottom: 12px;
+      padding-bottom: 5px;
+      border-bottom: 1px solid var(--border);
+      color: var(--accent);
+      font-size: 14px;
+      line-height: 1.3;
+    }
+
+    h3 {
+      margin-bottom: 3px;
+      font-size: 12px;
+      line-height: 1.35;
+    }
+
+    p {
+      margin-bottom: 8px;
+    }
+
+    ul {
+      margin-bottom: 0;
+      padding-left: 17px;
+    }
+
+    li {
+      margin-bottom: 4px;
+    }
+
+    a {
+      color: var(--text);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    section {
+      margin-bottom: 20px;
     }
 
     .role {
-      margin-bottom: var(--space-3);
-      color: var(--color-accent);
-      font-size: var(--font-size-heading);
+      margin-bottom: 10px;
+      color: var(--accent);
+      font-size: 14px;
       font-weight: 700;
     }
 
     .contact-list,
+    .plain-list,
     .skill-list,
-    .fact-list {
+    .proof-list {
       list-style: none;
       padding-left: 0;
     }
@@ -114,134 +116,210 @@
     .contact-list {
       display: flex;
       flex-wrap: wrap;
-      gap: var(--space-2) var(--space-4);
+      gap: 4px 16px;
       margin-bottom: 0;
-      color: var(--color-muted);
+      color: var(--muted);
     }
 
-    a {
-      color: var(--color-text);
-      text-decoration: underline;
-      text-underline-offset: 2px;
+    .lead {
+      margin-bottom: 6px;
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.55;
     }
 
-    section {
-      margin-bottom: var(--space-5);
-    }
-
-    h2 {
-      margin-bottom: var(--space-3);
-      padding-bottom: var(--space-1);
-      border-bottom: var(--border-width) solid var(--color-border);
-      color: var(--color-accent);
-      font-size: var(--font-size-heading);
-      line-height: 1.3;
-    }
-
-    h3 {
-      margin-bottom: var(--space-1);
-      font-size: var(--font-size-subheading);
-      line-height: 1.35;
-    }
-
-    p {
-      margin-bottom: var(--space-2);
-    }
-
-    ul {
-      margin-bottom: 0;
-      padding-left: var(--space-4);
-    }
-
-    li {
-      margin-bottom: var(--space-1);
-    }
-
-    article {
-      margin-bottom: var(--space-4);
-      break-inside: avoid;
-    }
-
-    article:last-child,
-    section:last-child {
-      margin-bottom: 0;
-    }
-
-    .meta {
-      margin-bottom: var(--space-2);
-      color: var(--color-muted);
-      font-size: var(--font-size-small);
-      font-weight: 600;
-    }
-
-    .skill-list li,
-    .fact-list li {
-      margin-bottom: var(--space-2);
+    .supporting-line {
+      color: var(--muted);
     }
 
     .label {
-      color: var(--color-text);
       font-weight: 700;
+    }
+
+    .skill-list li {
+      margin-bottom: 5px;
+    }
+
+    .proof-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 16px;
+      color: var(--muted);
+    }
+
+    .project-card,
+    .detail-block {
+      margin-bottom: 16px;
+      padding-left: 12px;
+      border-left: 3px solid var(--border);
+      break-inside: avoid-page;
+    }
+
+    .project-card:last-child,
+    .detail-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .project-index {
+      list-style: none;
+      margin: 0;
+      padding-left: 0;
+    }
+
+    .project-index li {
+      margin-bottom: 0;
+      padding: 7px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .project-index li:last-child {
+      border-bottom: 0;
+    }
+
+    .meta {
+      margin-bottom: 7px;
+      color: var(--muted);
+      font-size: 9.5px;
+      font-weight: 600;
+    }
+
+    .project-summary {
+      margin-bottom: 7px;
+      font-weight: 700;
+    }
+
+    .compact-list li {
+      margin-bottom: 3px;
+    }
+
+    .fact-list li {
+      margin-bottom: 4px;
+    }
+
+    .section-intro {
+      margin-bottom: 12px;
+      color: var(--muted);
+    }
+
+    .portfolio {
+      page-break-before: always;
+    }
+
+    .project-detail {
+      margin-bottom: 28px;
+      break-inside: auto;
+    }
+
+    .project-detail > h3 {
+      margin-bottom: 2px;
+      color: var(--accent);
+      font-size: 16px;
+    }
+
+    .detail-label {
+      margin: 12px 0 5px;
+      font-size: 11px;
+    }
+
+    .flow {
+      margin-bottom: 8px;
+      padding: 8px 10px;
+      border-left: 3px solid var(--accent);
+      background: #f7fafc;
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 9.5px;
+      line-height: 1.55;
+    }
+
+    .feature-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 3px 22px;
+      margin-bottom: 8px;
+    }
+
+    .feature-list li {
+      margin-bottom: 0;
+    }
+
+    .portfolio-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 16px;
+      margin-bottom: 10px;
+      padding-left: 0;
+      list-style: none;
     }
 
     .portfolio-gallery {
       display: grid;
-      grid-template-columns: 1fr;
-      gap: var(--space-4);
-      margin-top: var(--space-3);
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 12px;
     }
 
-    .portfolio-gallery figure {
+    figure {
       margin: 0;
-      padding: var(--space-3);
-      border: var(--border-width) solid var(--color-border);
-      break-inside: avoid;
+      break-inside: avoid-page;
     }
 
-    .portfolio-gallery img {
+    figure img {
       display: block;
       width: 100%;
       height: auto;
-      border: var(--border-width) solid var(--color-border);
+      border: 1px solid var(--border);
     }
 
-    .portfolio-gallery figcaption {
-      margin-top: var(--space-2);
-      color: var(--color-muted);
-      font-size: var(--font-size-body);
-      font-weight: 600;
+    figcaption {
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 9px;
       text-align: center;
     }
 
-    @media screen and (max-width: 480px) {
-      .resume-prose li {
-        word-break: keep-all;
+    .placeholder {
+      padding: 0 2px;
+      border-bottom: 1px dashed var(--muted);
+      color: var(--accent);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.92em;
+    }
+
+    @media screen and (max-width: 600px) {
+      .resume {
+        padding: 18px 14px;
       }
 
-      .resume-prose a {
+      .feature-list,
+      .portfolio-gallery {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-list,
+      .portfolio-links {
+        display: block;
+      }
+
+      .contact-list li,
+      .portfolio-links li {
+        margin-bottom: 4px;
+      }
+
+      .placeholder,
+      a {
         overflow-wrap: anywhere;
-        word-break: break-all;
-      }
-
-      .resume-prose .nowrap {
-        white-space: nowrap;
       }
     }
 
     @media print {
-      :root {
-        --font-size-title: 22px;
-        --font-size-heading: 13px;
-        --font-size-subheading: 11px;
-        --font-size-body: 9.5px;
-        --font-size-small: 8.5px;
-        --space-5: 14px;
-        --space-6: 0;
-      }
-
       body {
-        color: var(--color-text);
-        background: var(--color-surface);
+        font-size: 9.5px;
         -webkit-print-color-adjust: exact;
         print-color-adjust: exact;
       }
@@ -251,29 +329,37 @@
         padding: 0;
       }
 
-      a {
-        color: var(--color-text);
-        text-decoration: none;
+      h1 {
+        font-size: 22px;
       }
 
-      header,
-      section,
-      article {
-        break-inside: avoid;
+      h2 {
+        font-size: 12px;
       }
 
-      .portfolio-gallery {
-        grid-template-columns: 1fr;
-        gap: var(--space-2);
+      h3 {
+        font-size: 10.5px;
       }
 
-      .portfolio-gallery figure {
-        padding: var(--space-1);
+      section {
+        margin-bottom: 14px;
+      }
+
+      .portfolio {
+        break-before: page;
+      }
+
+      .project-detail {
+        margin-bottom: 18px;
       }
 
       .portfolio-gallery img {
-        max-height: 42mm;
+        max-height: 82mm;
         object-fit: contain;
+      }
+
+      a {
+        text-decoration: none;
       }
     }
   </style>
@@ -281,184 +367,272 @@
 <body>
   <div class="resume">
     <header>
-      <div class="header-content">
-        <div class="header-text">
-          <h1>이현겸 / Lee Hyeon Gyeom</h1>
-          <p class="role">백엔드 개발자</p>
-          <ul class="contact-list" aria-label="연락처">
-            <li><span class="label">Email</span>: <a href="mailto:hg102938363736@gmail.com">hg102938363736@gmail.com</a></li>
-            <li><span class="label">GitHub</span>: <a href="https://github.com/hyunkyumlee">https://github.com/hyunkyumlee</a></li>
-            <li><span class="label">Phone</span>: </li>
-          </ul>
-        </div>
-        <div class="photo-placeholder" aria-hidden="true">사진</div>
-      </div>
+      <h1>이현겸 / Lee Hyeon Gyeom</h1>
+      <p class="role">Java/Spring 백엔드 개발자</p>
+      <ul class="contact-list" aria-label="연락처">
+        <li><span class="label">Email</span>: <a href="mailto:hg102938363736@gmail.com">hg102938363736@gmail.com</a></li>
+        <li><span class="label">Phone</span>: <a href="tel:01099637776">010-9963-7776</a></li>
+        <li><span class="label">Location</span>: 경기도 광주</li>
+        <li><span class="label">GitHub</span>: <a href="https://github.com/hyunkyumlee">github.com/hyunkyumlee</a></li>
+      </ul>
     </header>
 
     <main>
       <section aria-labelledby="summary-heading">
-        <h2 id="summary-heading">핵심 요약</h2>
-        <ul>
-          <li>Java/Spring과 MySQL/Oracle 기반 웹 애플리케이션 개발을 준비해 온 백엔드 개발자 입니다.</li>
-          <li>에이콘아카데미 자바 백엔드 개발자 양성 과정에서 Java, JDBC, JSP/Servlet, Spring, Spring Data JPA, MyBatis, Thymeleaf, Git/GitHub, AWS, Docker, Kubernetes를 학습했습니다.</li>
-          <li>졸업작품 운동 앱 팀장, 객체지향 설계 문서화, C#/Oracle/MySQL 기반 DB 연동 프로젝트 경험을 통해 요구사항 분석, 데이터 흐름 이해, 팀 프로젝트 수행 역량을 쌓았습니다.</li>
-        </ul>
+        <h2 id="summary-heading">핵심 포지셔닝</h2>
+        <p class="lead">Java/Spring 기반 웹 서비스를 설계부터 배포까지 직접 구현하며, GitHub Actions·Docker·AWS를 활용한 CI/CD 환경 구축과 팀 프로젝트 리딩 경험을 갖춘 백엔드 개발자입니다.</p>
       </section>
 
       <section aria-labelledby="skills-heading">
         <h2 id="skills-heading">기술 역량</h2>
         <ul class="skill-list">
-          <li><span class="label">Backend</span>: Java, Spring, JDBC, JSP/Servlet, Spring Data JPA, MyBatis, Thymeleaf</li>
-          <li><span class="label">Frontend</span>: HTML/CSS/JavaScript, React, jQuery</li>
+          <li><span class="label">Backend</span>: Java 17, Spring Boot, Spring MVC, MyBatis, JDBC, Servlet/JSP, Thymeleaf</li>
           <li><span class="label">Database</span>: MySQL, Oracle, SQL</li>
-          <li><span class="label">DevOps/Cloud</span>: Git/GitHub, Linux, AWS EC2/RDS/S3/IAM, Docker, Docker Compose, Kubernetes, GitHub Actions</li>
-          <li><span class="label">Mobile/App</span>: Flutter, Firebase</li>
-          <li><span class="label">Additional</span>: Python, AI Agent 하네스</li>
+          <li><span class="label">DevOps/Cloud</span>: GitHub Actions, Docker, AWS EC2/RDS/S3, Linux</li>
+          <li><span class="label">Implemented Features</span>: AI 코딩테스트 생성·분석, 계층형 댓글, AJAX CRUD, 좋아요/싫어요 상태 관리, 중복 신고 방지, 관리자 신고 처리</li>
         </ul>
       </section>
 
-      <section aria-labelledby="projects-heading">
-        <h2 id="projects-heading">프로젝트</h2>
-        <article class="resume-prose">
+      <section aria-labelledby="selected-projects-heading">
+        <h2 id="selected-projects-heading">주요 프로젝트</h2>
+        <ul class="project-index">
+          <li><span class="label">Knowva</span> · 팀장 / 7명 · OpenAI API 기반 AI 코딩테스트·분석, GitHub Actions·Docker·AWS CI/CD · 최우수상</li>
+          <li><span class="label">StudyLog</span> · 계층형 댓글, AJAX CRUD, 좋아요/싫어요 상태 관리, 중복 신고 방지</li>
+          <li><span class="label">Managym</span> · 팀장 · 4개 역할 기반 운동·PT·결제·채팅·영상통화 앱 · 최우수상</li>
+          <li><span class="label">엘리베이터형 자판기 시스템</span> · BM/RM/SRD/SRS/AM/SDD/RTM · UC-01~UC-15 요구사항·UML 설계 · A+</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="education-heading">
+        <h2 id="education-heading">학력·교육·수상</h2>
+        <ul class="fact-list">
+          <li><span class="label">부천대학교 컴퓨터소프트웨어과</span> · 2021.03 ~ 2026.02 · 졸업</li>
+          <li><span class="label">에이콘아카데미 자바 백엔드 개발자 양성 과정</span> · 2026.01.22 ~ 2026.07.28</li>
+          <li><span class="label">수상</span>: 에이콘아카데미 최종 프로젝트 최우수상 · 부천대학교 졸업작품 최우수상 · 3학년 1학기 성적 최우수</li>
+          <li><span class="label">자격</span>: 정보처리산업기사(필기) · 한국산업인력공단</li>
+        </ul>
+      </section>
+
+      <section class="portfolio" aria-labelledby="portfolio-heading">
+        <h2 id="portfolio-heading">개발 중심 프로젝트 포트폴리오</h2>
+        <p class="section-intro">프로젝트 소개보다 담당 기능, 기술적 해결 방식, 운영·배포 결과를 중심으로 정리했습니다.</p>
+
+        <article class="project-detail">
           <h3>Knowva - E 학습터 플랫폼</h3>
-          <p class="meta"><time datetime="2026-06">2026.06</time> ~ <time datetime="2026-07">2026.07</time> · 에이콘아카데미 · 팀장 · Spring Boot, Thymeleaf, MyBatis, MySQL</p>
+          <p class="meta">7명 팀 · 팀장 · 2026.06 ~ 2026.07 · Spring Boot, Thymeleaf, MyBatis, MySQL, AWS</p>
+          <ul class="portfolio-links">
+            <li><span class="label">GitHub</span>: <a href="https://github.com/hyunkyumlee/Acorn-E-Learning">Repository</a></li>
+            <li><span class="label">Demo</span>: <a href="https://youtu.be/8a7laRKY914?si=134anzSLgy6cLvIH">Video</a></li>
+            <li><span class="label">운영</span>: <a href="https://knowvaedu.com">knowvaedu.com</a></li>
+            <li><span class="label">산출물</span>: <a href="https://app.notion.com/p/E-Knowva-37b04ef58e2a803287a3e65d4ec452b9?source=copy_link">Notion</a></li>
+          </ul>
+
+          <p class="detail-label label">한 줄 소개</p>
+          <p>학습 로드맵, 레벨 테스트, 이론·문제 학습, AI 코딩테스트·분석, 커뮤니티, 결제·Premium 기능을 제공하는 프로그래밍 학습 플랫폼입니다.</p>
+
+          <p class="detail-label label">담당 기능</p>
+          <ul class="feature-list">
+            <li>공통 response/error/validation/idempotency/config</li>
+            <li>AI 코딩테스트 문제·테스트케이스 생성</li>
+            <li>답안 저장·코드 실행·테스트케이스 채점</li>
+            <li>AI 해설·코드 리뷰·분석 report</li>
+            <li>AI 시험 eligibility/session/status 흐름</li>
+            <li>개발 명세·DDL·sample data 최신화</li>
+            <li>GitHub PR 197개 관리</li>
+            <li>CI/CD 및 AWS 운영 배포</li>
+          </ul>
+
+          <p class="detail-label label">사용 기술</p>
+          <p>Java 17, Spring Boot, Spring MVC, Thymeleaf, MyBatis, MySQL, GitHub Actions, Docker, AWS EC2/RDS/S3, ECR, SSM</p>
+
+          <p class="detail-label label">기술적으로 해결한 문제</p>
           <ul>
-            <li>최종 프로젝트 최우수상을 수상한 프로젝트입니다.</li>
-            <li>학습 로드맵, 레벨 테스트, 이론·문제 학습, <span class="nowrap">AI 코딩 테스트 및 분석</span>, 커뮤니티, 결제·Premium 기능을 갖춘 프로그래밍 학습 플랫폼을 팀으로 개발했습니다.</li>
-            <li>공통 구현부와 <span class="nowrap">AI를 활용한 코딩 테스트 및 분석</span> 기능을 담당하고, 프로젝트 개발 명세와 DDL·샘플 데이터를 최신화했습니다.</li>
-            <li>팀장으로 프로젝트 산출물과 GitHub PR을 관리하며, GitHub Actions, Docker, AWS를 활용한 배포를 담당했습니다.</li>
+            <li>AI 코딩테스트에서 학습 범위에 맞는 문제를 생성하고, AI 응답을 파싱·검증하는 흐름을 구현했습니다.</li>
+            <li>코드 실행 보안 정책과 테스트케이스 실행·채점 흐름을 구성해 제출 결과를 처리했습니다.</li>
+            <li>에디터 정답 노출과 문제 중복 생성 문제를 개선하고, 문제 생성 프롬프트와 모델 선정을 조정해 token 사용량 절감을 구현했습니다.</li>
+            <li>공통 Controller-Service-Mapper 규칙과 response/error/validation/idempotency 기준을 문서화해 7명 팀의 구현 경계를 정리했습니다.</li>
           </ul>
-        </article>
 
-        <article class="resume-prose">
-          <h3>StudyLog - 나만의 학습 기록 블로그 플랫폼</h3>
-          <p class="meta"><time datetime="2026-05">2026.05</time> · 에이콘아카데미 · Java 17, Servlet/JSP, Oracle, JDBC</p>
+          <p class="detail-label label">구조·흐름</p>
+          <p class="flow">GitHub Actions (test/build) → SAM/ECR → SSM → EC2 Docker → /health check<br>Route 53 → ALB → Target Group → Spring Boot container → MySQL/RDS</p>
+
+          <p class="detail-label label">성과</p>
           <ul>
-            <li>Markdown 기반 학습 기록을 작성하고 태그·시리즈로 정리하며 커뮤니티 상호작용을 지원하는 블로그 플랫폼을 개발했습니다.</li>
-            <li>댓글 목록을 부모-자식 트리 구조로 조립하고 AJAX 기반 댓글·대댓글 작성, 수정, 삭제 흐름을 구현했습니다.</li>
-            <li>게시글·댓글 반응 상태 전환과 중복 신고 방지, 관리자 신고 처리 흐름을 구현하며 서비스 계층·컨트롤러·JSP 화면의 책임을 분리했습니다.</li>
+            <li>7명 팀의 팀장으로 프로젝트 산출물과 GitHub PR 197개를 관리했습니다.</li>
+            <li>프로젝트 기준 Controller 42개, Service 49개, Mapper 49개, Template 53개, Test 20개 규모의 구조를 문서화했습니다.</li>
+            <li>에이콘아카데미 최종 프로젝트 최우수상을 수상했습니다.</li>
           </ul>
-        </article>
 
-        <article>
-          <h3>졸업작품 운동 앱</h3>
-          <p class="meta"><time datetime="2024-12">2024.12</time> ~ <time datetime="2025-11">2025.11</time> · 부천대학교 · 팀장 · Flutter, Firebase</p>
-          <ul>
-            <li>사용자, 온라인 트레이너, 헬스장 트레이너, 점주로 구분되는 계정 유형을 기반으로 운동 서비스 앱을 구성했습니다.</li>
-            <li>PT 등록, 온라인 코칭 프로그램 구매, 영상통화 코칭, 채팅 기능을 포함한 앱 개발을 진행했습니다.</li>
-            <li>팀장으로 프로젝트 방향과 역할 분담을 관리했으며, 부천대학교 졸업작품 최우수상을 수상했습니다.</li>
-          </ul>
-        </article>
-
-        <article>
-          <h3>객체지향시스템분석및설계 엘리베이터형 자판기 시스템</h3>
-          <p class="meta"><time datetime="2025-03">2025.03</time> ~ <time datetime="2025-06">2025.06</time> · 부천대학교 · Java, 요구사항명세서, BM, RM, SRS, AM, SDS</p>
-          <ul>
-            <li>엘리베이터형 자판기 시스템을 대상으로 객체지향 관점의 요구사항 분석과 설계를 수행했습니다.</li>
-            <li>요구사항명세서, BM, RM, SRS, AM, SDS 등 1,000페이지 이상의 설계 문서를 작성했습니다.</li>
-            <li>요구사항을 구조화하고 객체 간 책임을 구분하는 과정을 통해 A+ 성적을 받았습니다.</li>
-          </ul>
-        </article>
-
-        <article>
-          <h3>C# 우산 관리 프로젝트</h3>
-          <p class="meta"><time datetime="2024-09">2024.09</time> ~ <time datetime="2024-12">2024.12</time> · 부천대학교 · C#, Oracle, MySQL</p>
-          <ul>
-            <li>우산 대여, 반납, 포인트 적립, 연체 반납 시 연체금 징수 또는 포인트 차감 기능을 구현했습니다.</li>
-            <li>응용 프로그램과 Oracle/MySQL 데이터베이스를 연동하며 DB 기반 기능 구현 경험을 쌓았습니다.</li>
-          </ul>
-        </article>
-      </section>
-
-      <section aria-labelledby="academic-heading">
-        <h2 id="academic-heading">학력</h2>
-        <ul class="fact-list">
-          <li><span class="label">부천대학교 컴퓨터소프트웨어과</span> · <time datetime="2021-03">2021.03</time> ~ <time datetime="2026-02">2026.02</time> · 졸업</li>
-          <li><span class="label">범박고등학교 이과</span> · <time datetime="2018-03">2018.03</time> ~ <time datetime="2021-02">2021.02</time> · 졸업</li>
-        </ul>
-      </section>
-
-      <section aria-labelledby="training-heading">
-        <h2 id="training-heading">교육이수</h2>
-        <ul class="fact-list">
-          <li><span class="label">에이콘아카데미 자바 백엔드 개발자 양성 과정</span> · <time datetime="2026-01-22">2026.01.22</time> ~ <time datetime="2026-07-28">2026.07.28</time></li>
-          <li><span class="label">부천대학교 정보처리산업기사 필기 강의</span> · <time datetime="2025-07-07">2025.07.07</time> ~ <time datetime="2025-07-11">2025.07.11</time></li>
-        </ul>
-      </section>
-
-      <section aria-labelledby="awards-heading">
-        <h2 id="awards-heading">수상내역</h2>
-        <ul class="fact-list">
-          <li><span class="label">에이콘아카데미 최종 프로젝트 최우수상</span> · <time datetime="2026-07-28">2026.07.28</time></li>
-          <li><span class="label">부천대학교 졸업작품 최우수상</span> · <time datetime="2025-11-19">2025.11.19</time></li>
-          <li><span class="label">3학년 1학기 성적 최우수</span> · 부천대학교</li>
-        </ul>
-      </section>
-
-      <section aria-labelledby="certifications-heading">
-        <h2 id="certifications-heading">자격 및 기타</h2>
-        <ul class="fact-list">
-          <li><span class="label">정보처리산업기사(필기)</span> · 한국산업인력공단 · <time datetime="2025-08-22">2025.08.22</time></li>
-          <li><span class="label">운전면허 1종보통</span> · <time datetime="2021-06-04">2021.06.04</time></li>
-          <li><span class="label">병역</span>: 육군 · <time datetime="2022-10">2022.10</time> ~ <time datetime="2024-04">2024.04</time></li>
-        </ul>
-      </section>
-
-      <section aria-labelledby="portfolio-heading">
-        <h2 id="portfolio-heading">포트폴리오</h2>
-        <article class="resume-prose">
-          <h3>Knowva - E 학습터 플랫폼</h3>
-          <ul class="fact-list">
-            <li><span class="label">GitHub</span>: <a href="https://github.com/hyunkyumlee/Acorn-E-Learning" target="_blank" rel="noopener noreferrer">https://github.com/hyunkyumlee/Acorn-E-Learning</a></li>
-            <li><span class="label">시연 영상</span>: <a href="https://youtu.be/8a7laRKY914?si=134anzSLgy6cLvIH" target="_blank" rel="noopener noreferrer">https://youtu.be/8a7laRKY914?si=134anzSLgy6cLvIH</a></li>
-            <li><span class="label">산출물</span>: <a href="https://app.notion.com/p/E-Knowva-37b04ef58e2a803287a3e65d4ec452b9?source=copy_link" target="_blank" rel="noopener noreferrer">https://app.notion.com/p/E-Knowva-37b04ef58e2a803287a3e65d4ec452b9?source=copy_link</a></li>
-            <li><span class="label">Stack</span>: Java 17, Spring Boot 4, Spring MVC, Thymeleaf, MyBatis, MySQL, HTML/CSS/JavaScript, GitHub Actions, Docker, AWS</li>
-            <li><span class="label">문제 / 목표</span>: Java, CSS, 알고리즘 학습을 짧은 mission과 roadmap으로 나누고, 학습 기록을 바탕으로 다음 학습 순서를 안내하는 프로그래밍 학습 플랫폼입니다.</li>
-            <li><span class="label">주요 기능</span>: 학습 로드맵, 레벨 테스트, 이론·문제 학습, <span class="nowrap">AI 코딩 테스트 및 분석</span>, 커뮤니티, 결제·Premium 기능을 구성했습니다.</li>
-            <li><span class="label">담당 영역</span>: 팀장으로써 프로젝트 산출물과 GitHub PR을 관리하고, 공통 구현부 및 <span class="nowrap">AI를 활용한 코딩 테스트 및 분석</span> 기능을 담당했습니다.</li>
-            <li><span class="label">배포</span>: GitHub Actions, Docker, AWS를 활용해 배포 환경을 구성하고 배포를 담당했습니다.</li>
-            <li><span class="label">개선 사항</span>: AI 코딩 테스트에서 에디터 정답 노출과 중복 생성 문제를 개선했으며, 문제 생성 프롬프트 및 모델 선정 최적화를 통해 토큰 사용량 절감을 구현했습니다.</li>
-          </ul>
-          <div class="portfolio-gallery" aria-label="Knowva 프로젝트 화면 예시">
+          <div class="portfolio-gallery" aria-label="Knowva 핵심 기능 화면">
             <figure>
-              <img src="assets/knowva-learning-dashboard.png" alt="Knowva 학습 로드맵과 코딩테스트 Gate 화면 스크린샷">
-              <figcaption>학습 로드맵 및 코딩테스트 Gate</figcaption>
-            </figure>
-            <figure>
-              <img src="assets/knowva-coding-test.png" alt="Knowva Java 코딩테스트 코드 작성 화면 스크린샷">
+              <img src="assets/knowva-coding-test.png" alt="Knowva AI 코딩테스트 코드 작성 화면">
               <figcaption>AI 코딩테스트 코드 작성</figcaption>
             </figure>
             <figure>
-              <img src="assets/knowva-coding-analysis.png" alt="Knowva 과목별과 난이도별 코딩테스트 분석 화면 스크린샷">
+              <img src="assets/knowva-coding-analysis.png" alt="Knowva 코딩테스트 분석 화면">
               <figcaption>코딩테스트 분석</figcaption>
             </figure>
           </div>
         </article>
 
-        <article>
+        <article class="project-detail">
           <h3>StudyLog - 나만의 학습 기록 블로그 플랫폼</h3>
-          <ul class="fact-list">
-            <li><span class="label">GitHub</span>: <a href="https://github.com/SEUIL/acorncampus_studyLog" target="_blank" rel="noopener noreferrer">https://github.com/SEUIL/acorncampus_studyLog</a></li>
-            <li><span class="label">Stack</span>: Java 17, Java EE 8 Servlet/JSP, Maven, Oracle 19c, JDBC, PreparedStatement, JSP/JSTL, Vanilla JS, Session 인증, BCrypt, OpenAI API</li>
-            <li><span class="label">문제 / 목표</span>: Markdown 기반 학습 기록을 작성하고 태그/시리즈로 정리하며 커뮤니티 상호작용을 지원하는 블로그 플랫폼입니다.</li>
-            <li><span class="label">담당 영역</span>: 담당 영역은 댓글 / 좋아요 / 신고이며, 담당 영역 중심으로 댓글 트리 구조, 게시글·댓글 좋아요/싫어요, 신고 접수 AJAX 흐름, 게시글 상세·작성 화면 JSP 연결을 다뤘습니다.</li>
-            <li><span class="label">댓글</span>: CommentService에서 flat 댓글 목록을 부모-자식 트리 구조로 조립하고, CommentController에서 <code>/l_check/comment/*</code> AJAX 요청으로 댓글/대댓글 작성, 수정, 삭제를 처리했습니다.</li>
-            <li><span class="label">좋아요</span>: LikeService에서 동일 반응 재클릭 취소, 다른 반응 변경, 최초 클릭 등록 상태 머신을 구성하고, LikeController에서 게시글/댓글 좋아요 count와 사용자 반응 상태를 JSON으로 반환했습니다.</li>
-            <li><span class="label">신고 및 관리</span>: ReportService에서 게시글/댓글 중복 신고 방지, 신고 접수, 관리자 신고 목록/처리 흐름을 구성하고, ReportController에서 <code>/l_check/report/*</code> AJAX 요청으로 게시글/댓글 신고를 접수했습니다.</li>
-            <li><span class="label">결과 / 배운 점</span>: 게시글 상세 화면에서 댓글, 반응, 신고가 비동기 흐름으로 연결되는 구조를 구현하며 Servlet/JSP 환경에서 서비스 계층, 컨트롤러, JSP 화면 연결 책임을 분리하는 경험을 쌓았습니다.</li>
+          <p class="meta">에이콘아카데미 · 2026.05 · Java 17, Java EE 8 Servlet/JSP, Maven, Oracle 19c, JDBC, Vanilla JS, BCrypt, OpenAI API</p>
+          <ul class="portfolio-links">
+            <li><span class="label">GitHub</span>: <a href="https://github.com/SEUIL/acorncampus_studyLog">Repository</a></li>
           </ul>
-          <div class="portfolio-gallery" aria-label="StudyLog 프로젝트 화면 예시">
+
+          <p class="detail-label label">한 줄 소개</p>
+          <p>Markdown 기반 학습 기록을 작성하고 태그·시리즈로 정리하며 커뮤니티 상호작용을 지원하는 블로그 플랫폼입니다.</p>
+
+          <p class="detail-label label">담당 기능</p>
+          <ul class="feature-list">
+            <li>계층형 댓글 시스템</li>
+            <li>AJAX 기반 댓글·대댓글 CRUD</li>
+            <li>좋아요/싫어요 상태 관리</li>
+            <li>게시글·댓글 반응 count와 사용자 상태 반환</li>
+            <li>중복 신고 방지 로직</li>
+            <li>관리자 신고 목록·처리 기능</li>
+          </ul>
+
+          <p class="detail-label label">사용 기술</p>
+          <p>Java 17, Java EE 8 Servlet/JSP, Maven, Oracle 19c, JDBC, PreparedStatement, JSP/JSTL, Vanilla JS, Session 인증, BCrypt, OpenAI API</p>
+
+          <p class="detail-label label">기술적으로 해결한 문제</p>
+          <ul>
+            <li>CommentService에서 flat 댓글 목록을 부모-자식 트리 구조로 조립해 계층형 댓글을 구현했습니다.</li>
+            <li>CommentController에서 <code>/l_check/comment/*</code> AJAX 요청을 처리하고 댓글·대댓글 작성, 수정, 삭제 결과를 화면에 연결했습니다.</li>
+            <li>LikeService에서 최초 등록, 동일 반응 취소, 다른 반응 변경을 상태 흐름으로 구현했습니다.</li>
+            <li>ReportService에서 게시글·댓글의 중복 신고를 방지하고 관리자 신고 처리 흐름을 분리했습니다.</li>
+            <li>Service 계층에 비즈니스 로직을 배치해 Controller와 JSP 화면의 책임을 구분했습니다.</li>
+          </ul>
+
+          <p class="detail-label label">구조·흐름</p>
+          <p class="flow">Browser AJAX → Comment/Like/Report Controller → Service (tree/state/dedup) → JDBC → Oracle → JSON/JSP</p>
+
+          <p class="detail-label label">성과</p>
+          <p>게시글 상세 화면에서 댓글, 반응, 신고 기능을 비동기 흐름으로 연결하고 Servlet/JSP 환경의 계층 분리 구조를 구현했습니다.</p>
+
+          <div class="portfolio-gallery" aria-label="StudyLog 핵심 기능 화면">
             <figure>
-              <img src="assets/studylog-comments.png" alt="StudyLog 학습 기록 블로그 플랫폼 AJAX 추천 및 댓글 시스템 스크린샷">
-              <figcaption>AJAX 추천 및 댓글 시스템</figcaption>
+              <img src="assets/studylog-comments.png" alt="StudyLog AJAX 댓글과 반응 기능 화면">
+              <figcaption>AJAX 댓글·반응 기능</figcaption>
             </figure>
             <figure>
-              <img src="assets/studylog-report.png" alt="StudyLog 학습 기록 블로그 플랫폼 주요 기능 Features 스크린샷">
-              <figcaption>신고 및 관리</figcaption>
+              <img src="assets/studylog-report.png" alt="StudyLog 신고 및 관리자 처리 화면">
+              <figcaption>신고 및 관리자 처리</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="project-detail">
+          <h3>Managym - 헬스장·운동 코칭 관리 앱</h3>
+          <p class="meta">부천대학교 · 팀장 · 2024.12 ~ 2025.11 · Flutter, Firebase, Agora, KakaoPay</p>
+          <ul class="portfolio-links">
+            <li><span class="label">GitHub</span>: <a href="https://github.com/hyunkyumlee/managym">Source</a></li>
+            <li><span class="label">문서·발표자료</span>: <a href="https://github.com/hyunkyumlee/3rd_pj">Repository</a></li>
+            <li><span class="label">발표 영상</span>: <a href="https://youtu.be/eezuH4wDfOA?si=Q7UIiWDhBXQISogn">YouTube</a></li>
+          </ul>
+
+          <p class="detail-label label">한 줄 소개</p>
+          <p>사용자·온라인 트레이너·헬스장 트레이너·점주 4개 역할을 분리해 운동, PT, 시설 운영 흐름을 제공하는 Flutter/Firebase 앱입니다.</p>
+
+          <p class="detail-label label">담당 기능</p>
+          <ul class="feature-list">
+            <li>프로젝트 방향 설정·역할 분담</li>
+            <li>4개 계정 유형별 화면·권한 흐름</li>
+            <li>운동 루틴·목표·캘린더·완료 기록</li>
+            <li>트레이너 검색·필터·프로필·리뷰</li>
+            <li>PT·온라인 코칭 신청·결제</li>
+            <li>1:1 채팅·이미지 전송·푸시 알림</li>
+            <li>Agora 1:1 영상통화·통화방 관리</li>
+            <li>헬스장 이용권 구매·QR 출석·매출 관리</li>
+          </ul>
+
+          <p class="detail-label label">사용 기술</p>
+          <p>Flutter, Firebase Authentication, Firestore, Storage, Cloud Messaging, Google Sign-In, Google Maps, Agora RTC, KakaoPay WebView</p>
+
+          <p class="detail-label label">기술적으로 해결한 문제</p>
+          <ul>
+            <li>회원·온라인 트레이너·헬스장 트레이너·점주를 role 기반으로 분기하고 각 역할의 navigation과 관리 범위를 분리했습니다.</li>
+            <li>Firestore의 users, routines, goals, sharedRoutines, sharedGoals, chats 구조를 사용해 운동 데이터와 트레이너 공유 흐름을 연결했습니다.</li>
+            <li>영상통화방의 멤버십 변화를 감지해 입장 알림을 보내고, 역할·이용권 상태에 따라 영상통화 진입 조건을 제어했습니다.</li>
+            <li>PT·이용권 결제 내역을 회원·트레이너·점주 화면의 코칭/매출 흐름에 매핑했습니다.</li>
+          </ul>
+
+          <p class="detail-label label">구조·흐름</p>
+          <p class="flow">Role selection → Flutter role navigation → Firebase Auth/Firestore/Storage/Messaging<br>운동·목표·루틴 → 트레이너 공유 → PT/이용권 결제 → 채팅·Agora 영상통화</p>
+
+          <p class="detail-label label">성과</p>
+          <ul>
+            <li>팀장으로 4개 역할의 서비스 흐름과 프로젝트 일정·역할 분담을 관리했습니다.</li>
+            <li>운동 기록부터 코칭, 결제, 실시간 커뮤니케이션까지 이어지는 사용자 여정을 구현했습니다.</li>
+            <li>부천대학교 졸업작품 최우수상을 수상했습니다.</li>
+          </ul>
+
+          <div class="portfolio-gallery" aria-label="Managym 점주 홈 화면과 역할별 기능 흐름">
+            <figure>
+              <img src="assets/managym-owner-home.png" alt="Managym 앱의 점주 홈 화면으로 수익 현황, 오늘의 업무, 근무자 관리 정보를 보여준다">
+              <figcaption>실제 앱 점주 홈·수익·업무·근무자 관리</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/managym-feature-tree.png" alt="Managym 역할별 기능 흐름도">
+              <figcaption>역할별 기능 흐름도</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="project-detail">
+          <h3>엘리베이터형 자판기 시스템</h3>
+          <p class="meta">부천대학교 · 5명 팀 · 2025.03 ~ 2025.06 · UML, BM/RM, SRS, AM, SDD, RTM</p>
+          <ul class="portfolio-links">
+            <li><span class="label">GitHub</span>: <a href="https://github.com/hyunkyumlee/OOSASD">Repository</a></li>
+          </ul>
+
+          <p class="detail-label label">한 줄 소개</p>
+          <p>엘리베이터형 자판기 시스템을 대상으로 요구사항을 구조화하고 객체 간 책임을 설계한 객체지향 분석·설계 프로젝트입니다.</p>
+
+          <p class="detail-label label">담당 기능</p>
+          <ul class="feature-list">
+            <li>BM·RM·SRD 요구사항 모델링</li>
+            <li>SRS 2차 작성·개정 관리</li>
+            <li>AM 2차 분석 모델과 BCE 근거 정리</li>
+            <li>SDD·RTM 반영 및 문서 표준화</li>
+          </ul>
+
+          <p class="detail-label label">사용 기술</p>
+          <p>UML, Draw.io, BM, RM, SRD, SRS, AM, SDD, RTM</p>
+
+          <p class="detail-label label">기술적으로 해결한 문제</p>
+          <ul>
+            <li>낙하 방식 자판기의 상품 파손·걸림 문제를 상품 선택 → 결제 → 엘리베이터 이동 → 안전 배출 흐름으로 재구성했습니다.</li>
+            <li>기능·비기능 요구사항을 BM, RM, SRD, SRS, AM, SDD, RTM으로 추적해 문서 간 누락과 불일치를 줄였습니다.</li>
+            <li>사용자·관리자·외부 결제 시스템의 책임을 유스케이스와 BCE/클래스/시퀀스/통신/상태 모델로 분리했습니다.</li>
+            <li>결제 실패, 재고 부족, 센서 고장, 관리자 알림 등 예외 흐름을 요구사항과 활동 다이어그램에 반영했습니다.</li>
+          </ul>
+
+          <p class="detail-label label">구조·흐름</p>
+          <p class="flow">BM/RM/SRD → SRS → AM(BCE·UML) → SDD → RTM → 요구사항·설계·테스트 추적</p>
+
+          <p class="detail-label label">성과</p>
+          <ul>
+            <li>5명 팀에서 SRS 2차·AM 3차·SDD 3차·RTM 8차 산출물을 연결해 관리했습니다.</li>
+            <li>UC-01~UC-15 유스케이스와 요구사항·분석·설계 모델을 하나의 레포지토리에 문서화했습니다.</li>
+            <li>A+ 성적으로 마무리했습니다.</li>
+          </ul>
+          <div class="portfolio-gallery" aria-label="엘리베이터형 자판기 시스템 분석 모델 산출물">
+            <figure>
+              <img src="assets/oosasd-am-page-03-word-capture.png" alt="AM 문서 3페이지의 요구사항, 유스케이스, BCE, 클래스, RTM으로 구성된 목차">
+              <figcaption>AM: 요구·유스케이스·BCE·클래스·RTM 문서 구성</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/oosasd-am-page-36-word-capture.png" alt="AM 문서 36페이지의 상품 선택 Boundary Control Entity 클래스 명세서">
+              <figcaption>AM: 상품 선택의 Boundary·Control·Entity 책임 분리</figcaption>
             </figure>
           </div>
         </article>
       </section>
+
     </main>
   </div>
 </body>
