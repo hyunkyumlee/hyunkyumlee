@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>이현겸 백엔드 개발자 이력서·포트폴리오</title>
+  <title>이현겸 Java/Spring 백엔드 개발자 이력서·포트폴리오</title>
+  <meta name="description" content="Java/Spring Boot 백엔드 개발자 이현겸의 프로젝트 이력서와 포트폴리오">
   <style>
     :root {
       --ink: #14202c;
@@ -59,6 +60,8 @@
     .core h3 { margin-bottom: 2mm; color: var(--blue-deep); font-size: 10.7pt; }
     .core p { margin: 0; color: var(--muted); line-height: 1.48; }
     .project-row { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(48mm, 0.85fr); gap: var(--space-4); margin-top: 2.2mm; padding: 1.4mm 3.4mm; border: 1.3px solid var(--blue); border-radius: 2.2mm; background: var(--paper); break-inside: avoid-page; }
+    .featured-project { border-width: 2px; border-color: var(--blue-deep); }
+    .project-badge { display: inline-block; margin: 0 0 1.2mm; padding: 0.7mm 1.8mm; background: var(--blue-deep); color: #fff; font-size: 9.4pt; font-weight: 700; line-height: 1.25; }
     .project-row h3 { margin-bottom: 1mm; }
     .meta { margin: 0 0 1.6mm; color: var(--muted); font-size: 10pt; line-height: 1.4; }
     .project-meta { display: flex; flex-wrap: wrap; gap: 0.8mm 3mm; }
@@ -87,10 +90,10 @@
     .portfolio-separator p { margin: 0.6mm 0 0; color: var(--muted); font-size: 9.8pt; line-height: 1.3; }
     .nowrap { white-space: nowrap; }
 
-    .project-page,
-    .self-introduction { break-before: page; }
+    .project-page { break-before: page; }
     .project-page { margin-top: 16mm; }
     .project-page.project-continuation { margin-top: 10mm; }
+    .project-page.compact-project { margin-top: 12mm; }
     .project-head { display: flex; justify-content: space-between; gap: var(--space-5); padding-bottom: 3mm; border-bottom: 3px solid var(--blue); }
     .project-head > div { min-width: 0; }
     .project-head h2 { margin-bottom: 1mm; font-size: 19pt; letter-spacing: -0.045em; }
@@ -149,28 +152,44 @@
     figure { margin: 0; padding: 2mm; border: 1px solid var(--line); background: var(--paper); break-inside: avoid-page; }
     figure img { display: block; width: 100%; height: 38mm; object-fit: contain; }
     figcaption { margin-top: 2mm; color: var(--muted); font-size: 10pt; line-height: 1.3; text-align: center; }
-    .studylog-resolution figure img { height: 64mm; }
-    .managym-figure img { height: 65mm; }
-    .owner-module-map { display: block; width: 100%; height: 65mm; }
-    .owner-module-map .node-title, .owner-module-map .node-title-light { font-size: 32px; }
-    .oosasd-evidence-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4mm; }
-    .doc-capture { height: 42mm; overflow: hidden; }
-    .doc-capture img { display: block; width: 100%; height: 100%; object-fit: cover; }
-    .oosasd-figure--toc .doc-capture img { object-position: center 20%; }
-    .oosasd-figure--bce .doc-capture img { object-position: center 30%; }
-    .project-page[aria-labelledby="oosasd-heading"] .image-grid { margin-top: 3mm; }
-    .oosasd-resolution { padding-top: 12mm; }
     .managym-page .decision { min-height: 31mm; padding: 3mm; }
-    .managym-page .detail-card { padding: 2.8mm; }
-    .managym-page .detail-card li { margin-bottom: 1mm; }
+    .studylog-page .diagram-panel { margin: 4mm 0; }
+    .studylog-detail .detail-grid { gap: 3mm; }
+    .studylog-detail .detail-card { padding: 2.8mm; }
+    .studylog-detail .detail-card li { margin-bottom: 0.9mm; line-height: 1.36; }
+    .studylog-detail .issue-list { gap: 2.4mm; }
+    .studylog-detail .issue { grid-template-columns: 20mm 1fr; padding: 2.8mm; }
+    .studylog-detail .issue p { margin-bottom: 0.7mm; font-size: 10.6pt; line-height: 1.35; }
+    .studylog-detail .image-grid { gap: 3mm; margin-top: 3mm; }
+    .studylog-detail figure { padding: 1mm; }
+    .studylog-detail figure img { height: auto; }
+    .studylog-detail figcaption { margin-top: 1mm; font-size: 9.4pt; }
+    .managym-screens { margin-top: 3mm; }
+    .managym-screens figure { padding: 1.5mm; }
+    .managym-screens figure img { height: 69mm; }
+    .managym-screens figcaption { margin-top: 1mm; font-size: 9.2pt; }
+    .oosasd-evidence-grid { margin-top: 3mm; }
+    .oosasd-evidence-grid figure { padding: 1.5mm; }
+    .oosasd-evidence-grid figure img { height: 53mm; }
+    .oosasd-evidence-grid figcaption { margin-top: 1mm; font-size: 9.2pt; }
+    .compact-project .project-tagline { margin: 4mm 0; font-size: 10.7pt; }
+    .compact-project .chips { margin-bottom: 4mm; }
+    .compact-project .detail-card { padding: 3mm; }
+    .compact-project .detail-card li { margin-bottom: 1.2mm; }
+    .compact-project .issue-list { gap: 2.4mm; }
+    .compact-project .diagram-panel { margin: 4mm 0; }
+    .compact-project .architecture-diagram--compact { max-height: 57mm; }
+    .knowva-detail .detail-grid { gap: 3mm; }
+    .knowva-detail .detail-card { padding: 2.6mm; }
+    .knowva-detail .detail-card li { margin-bottom: 0.8mm; line-height: 1.35; }
+    .knowva-detail .issue-list { gap: 2mm; }
+    .knowva-detail .issue { grid-template-columns: 20mm 1fr; padding: 2.4mm; }
+    .knowva-detail .issue p { margin-bottom: 0.6mm; font-size: 10.6pt; line-height: 1.34; }
+    .knowva-detail .image-grid { gap: 3mm; margin-top: 3mm; }
+    .knowva-detail figure { padding: 1mm; }
+    .knowva-detail figure img { height: auto; }
+    .knowva-detail figcaption { margin-top: 1mm; font-size: 9.4pt; }
 
-    .self-introduction { margin-top: 0; }
-    .self-introduction > h2 { padding-bottom: 2mm; border-bottom: 3px solid var(--blue); color: var(--blue); font-size: 19pt; }
-    .self-introduction article { margin-top: 3.4mm; padding: 3mm 3.5mm; border-top: 3px solid var(--blue); background: var(--card); break-inside: avoid-page; }
-    .self-introduction article h3 { margin-bottom: 1mm; }
-    .self-introduction .meta { margin-bottom: 3mm; }
-    .placeholder { padding: 0 1mm; border-bottom: 1px dashed var(--muted); color: var(--blue); font-weight: 700; white-space: nowrap; }
-    .placeholder-group { white-space: nowrap; }
     .term-nowrap { white-space: nowrap; }
 
     @media screen and (max-width: 700px) {
@@ -201,11 +220,12 @@
       .resume > section[aria-labelledby="project-summary-heading"] { margin-top: 7mm; }
       .resume > section[aria-labelledby="credential-heading"] { margin-top: 9mm; padding-top: 0; break-before: auto; }
       .credential-card { padding: 1.8mm 2.4mm; }
-      .project-page, .self-introduction { break-before: page; }
+      .project-page { break-before: page; }
       .project-page { margin-top: 0; padding-top: 4mm; }
+      .project-page.project-continuation { margin-top: 0; }
+      .project-page.compact-project { margin-top: 0; }
       .portfolio-separator { margin-bottom: 4mm; padding: 2.5mm 0; }
       .portfolio-separator strong { font-size: 13pt; }
-      .oosasd-resolution { padding-top: 12mm; }
     }
   </style>
 </head>
@@ -226,31 +246,30 @@
 
     <section class="intro-summary" aria-label="개발자 소개">
       <ul>
-        <li>Spring Boot와 MySQL을 기반으로 웹 서비스를 <span class="nowrap">설계·구현</span> 가능</li>
-        <li>AI API 연동, Docker 기반 배포, <span class="nowrap">AWS EC2/RDS/S3 운영</span>, <span class="nowrap">GitHub Actions CI/CD 경험</span></li>
-        <li>MVC, MyBatis, JDBC, Servlet/JSP 등 서버 개발 기술을 바탕으로 <span class="nowrap">구조적인 문제해결력 보유</span></li>
-        <li>PM 경험을 통해 <span class="nowrap">협업과 일정·산출물 관리 역량</span>을 갖춘 인재</li>
+        <li>Java/Spring Boot와 MySQL 기반 <span class="nowrap">웹 서비스 설계·개발 경험</span></li>
+        <li>OpenAI API 연동 및 Docker·AWS·GitHub Actions 기반 <span class="nowrap">배포 환경 구축 경험</span></li>
+        <li>프로젝트 팀장으로 개발 기준 수립, <span class="nowrap">PR 리뷰·병합 관리</span> 및 일정·산출물 조율 경험</li>
       </ul>
     </section>
 
     <section aria-labelledby="project-summary-heading">
       <h2 id="project-summary-heading">프로젝트</h2>
       <p class="portfolio-intro">주요 프로젝트별 담당 기능, 기술적 문제 해결, 구현 결과를 정리했습니다.</p>
-      <article class="project-row">
-        <div><h3>Knowva · E 학습터 플랫폼</h3><p class="meta project-meta"><span><b>기관</b>에이콘아카데미</span><span><b>인원</b>7명</span><span><b>역할</b>팀장(PM)</span><span><b>기간</b>2026.06–07</span></p><p class="tech">Spring Boot · MyBatis · MySQL · OpenAI API · GitHub Actions · Docker · AWS</p></div>
-        <div class="outcome"><p>AI 시험·분석 상태 흐름</p><p>OIDC CI/CD · PR 197개</p></div>
+      <article class="project-row featured-project">
+        <div><p class="project-badge">대표 백엔드 프로젝트</p><h3>Knowva · E 학습터 플랫폼</h3><p class="meta project-meta"><span><b>기관</b>에이콘아카데미</span><span><b>인원</b>7명</span><span><b>역할</b>백엔드 개발 · 팀장(PM)</span><span><b>기간</b>2026.06–07</span></p><p class="tech">Java 17 · Spring Boot · MyBatis · MySQL · OpenAI API · GitHub Actions · Docker · AWS</p></div>
+        <div class="outcome"><p>AI 코딩테스트·분석 기능 개발</p><p>OIDC CI/CD · <span class="nowrap">팀 PR 197건 리뷰·병합 관리</span></p></div>
       </article>
       <article class="project-row">
-        <div><h3>StudyLog · 학습 기록 블로그 플랫폼</h3><p class="meta project-meta"><span><b>기관</b>에이콘아카데미</span><span><b>인원</b>5명</span><span><b>역할</b>팀원</span><span><b>기간</b>2026.05</span></p><p class="tech">Java 17 · Servlet/JSP · JDBC · Oracle 19c · Vanilla JS</p></div>
-        <div class="outcome"><p>O(1) 댓글 트리·반응 상태</p><p>신고 트랜잭션 경계</p></div>
+        <div><h3>StudyLog · 학습 기록 블로그 플랫폼</h3><p class="meta project-meta"><span><b>기관</b>에이콘아카데미</span><span><b>인원</b>5명</span><span><b>역할</b>백엔드 개발</span><span><b>기간</b>2026.05</span></p><p class="tech">Java 17 · Servlet/JSP · JDBC · Oracle 19c · Vanilla JS</p></div>
+        <div class="outcome"><p>계층형 댓글·좋아요/싫어요 처리</p><p>신고 승인 시 데이터 불일치 방지</p></div>
       </article>
       <article class="project-row">
-        <div><h3>Managym · 운동 코칭 관리 앱</h3><p class="meta project-meta"><span><b>기관</b>부천대학교</span><span><b>인원</b>3명</span><span><b>역할</b>팀장(PM)</span><span><b>기간</b>2024.12–2025.11</span></p><p class="tech">Flutter · Firebase Auth/Firestore/Storage · Agora RTC · KakaoPay WebView</p></div>
-        <div class="outcome"><p>회원 활성 상태 동기화</p><p>1:1 채팅·미디어 스트림</p></div>
+        <div><h3>Managym · 운동 코칭 관리 앱</h3><p class="meta project-meta"><span><b>기관</b>부천대학교</span><span><b>인원</b>3명</span><span><b>역할</b>개발 · 팀장(PM)</span><span><b>기간</b>2024.12–2025.11</span></p><p class="tech">Flutter · Firebase Auth/Firestore/Storage · Agora RTC<br><span class="nowrap">KakaoPay Test API</span></p></div>
+        <div class="outcome"><p>Firebase 기반 회원·채팅 상태 관리</p><p>카카오페이 테스트 결제 흐름 구현</p></div>
       </article>
       <article class="project-row">
-        <div><h3>엘리베이터형 자판기 시스템</h3><p class="meta project-meta"><span><b>기관</b>부천대학교</span><span><b>인원</b>5명</span><span><b>역할</b>SRS~AM 팀장 · RTM 담당(PM)</span><span><b>기간</b>2025.03–06</span></p><p class="tech">UML · BM/RM · SRS · AM · SDD · RTM</p></div>
-        <div class="outcome"><p>요구사항·UML 모델 추적</p><p>RTM 8차 개정 관리 · A+</p></div>
+        <div><h3>엘리베이터형 자판기 시스템 설계</h3><p class="meta project-meta"><span><b>기관</b>부천대학교</span><span><b>인원</b>5명</span><span><b>역할</b>분석 문서 리딩 · RTM 관리(PM)</span><span><b>기간</b>2025.03–06</span></p><p class="tech">요구사항 분석 · UML · SRS · AM · SDD · RTM</p></div>
+        <div class="outcome"><p>요구사항 → 설계 → 검증 추적</p><p><span class="nowrap">RTM 8차 개정 관리</span> · A+</p></div>
       </article>
     </section>
 
@@ -270,21 +289,21 @@
         <div><strong>포트폴리오</strong><p>프로젝트별 담당 기능, 기술적 문제 해결, 구현 결과</p></div>
       </div>
       <div class="project-head">
-        <div><h2 id="knowva-design-heading">Knowva · E 학습터 플랫폼</h2><p class="meta project-meta"><span><b>기관</b>에이콘아카데미</span><span><b>인원</b>7명</span><span><b>역할</b>팀장(PM)</span><span><b>기간</b>2026.06–07</span></p></div>
+        <div><p class="project-badge">대표 백엔드 프로젝트</p><h2 id="knowva-design-heading">Knowva · E 학습터 플랫폼</h2><p class="meta project-meta"><span><b>기관</b>에이콘아카데미</span><span><b>인원</b>7명</span><span><b>역할</b>백엔드 개발 · 팀장(PM)</span><span><b>기간</b>2026.06–07</span></p></div>
         <ul class="project-links">
           <li><a class="project-link" href="https://github.com/hyunkyumlee/Acorn-E-Learning"><svg class="link-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="6" cy="6" r="2.4"/><circle cx="18" cy="18" r="2.4"/><circle cx="18" cy="6" r="2.4"/><path d="M8.4 6h7.2M6 8.4V15a3 3 0 0 0 3 3h6.6"/></svg><span>GitHub Repository</span></a></li>
           <li><a class="project-link" href="https://youtu.be/8a7laRKY914?si=134anzSLgy6cLvIH"><svg class="link-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3z"/></svg><span>시연 영상</span></a></li>
           <li><a class="project-link" href="https://app.notion.com/p/E-Knowva-37b04ef58e2a803287a3e65d4ec452b9"><svg class="link-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h5M9 12h6M9 16h6"/></svg><span>노션 산출물</span></a></li>
         </ul>
       </div>
-      <p class="project-tagline">AI 생성 문제·코드 실행·채점·분석 상태와 AWS 운영 배포 파이프라인을 연결한 Java/Spring 웹 서비스</p>
-      <ul class="chips" aria-label="Knowva 사용 기술"><li>Java 17</li><li>Spring Boot</li><li>Spring MVC</li><li>Thymeleaf</li><li>MyBatis</li><li>MySQL</li><li>OpenAI API</li><li>GitHub Actions</li><li>Docker</li><li>AWS EC2/RDS/S3</li><li>ECR</li><li>SSM</li></ul>
+      <p class="project-tagline">Spring Boot·MyBatis·MySQL 기반 AI 코딩테스트·분석 기능과 <span class="nowrap">AWS CI/CD 배포</span>를 구현한 웹 서비스</p>
+      <ul class="chips" aria-label="Knowva 사용 기술"><li>Java 17</li><li>Spring Boot</li><li>MyBatis</li><li>MySQL</li><li>Spring MVC</li><li>Thymeleaf</li><li>OpenAI API</li><li>GitHub Actions</li><li>Docker</li><li>AWS EC2/RDS/S3</li><li>ECR</li><li>SSM</li></ul>
 
-      <h3 class="section-title">설계·기술 선택</h3>
+      <h3 class="section-title">핵심 구현과 해결한 문제</h3>
       <div class="decision-grid">
-        <article class="decision"><h4>시험 데이터 경계</h4><p>OpenAI raw 응답에 정답 로직이 포함돼도 학습자·분석 AI에는 공통 TODO starter code만 전달해 시험 데이터와 해설 노출을 분리했습니다.</p></article>
-        <article class="decision"><h4>분석 생성 상태</h4><p>요청 token과 성공 report로 중복 분석 생성을 막고, 실패 요청만 재시도하도록 분석 상태를 분리했습니다.</p></article>
-        <article class="decision"><h4>운영 배포 환경</h4><p>GitHub OIDC로 IAM Role을 assume한 뒤 ECR image를 SSM으로 EC2에 배포하고 /health 성공 여부로 완료를 검증합니다.</p></article>
+        <article class="decision"><h4>AI 정답 데이터 노출 방지</h4><p>문제 생성 응답의 정답 로직은 서버에만 보관하고, 학습자와 분석 기능에는 TODO starter code만 전달하도록 분리했습니다.</p></article>
+        <article class="decision"><h4>분석 요청 중복 방지</h4><p>사용자·시험 기준 분석 결과 잠금과 중복 저장 방지로 이미 생성된 분석은 재사용하고, 실패한 요청만 재시도하도록 구현했습니다.</p></article>
+        <article class="decision"><h4>OIDC 기반 배포 보안</h4><p>OIDC 단기 권한으로 <span class="nowrap">Docker image</span>를 ECR에 저장하고, SSM으로 EC2에 배포한 뒤 서비스의 정상 응답을 확인했습니다.</p></article>
       </div>
       <div class="diagram-panel" aria-label="Knowva 운영과 배포 아키텍처">
         <h3>운영·배포 아키텍처</h3>
@@ -308,31 +327,32 @@
           <rect class="node-soft" x="220" y="238" width="112" height="38" rx="8"/><text class="node-title" x="276" y="262" text-anchor="middle">OIDC / IAM</text>
           <rect class="node-green" x="384" y="238" width="96" height="38" rx="8"/><text class="node-title" x="432" y="262" text-anchor="middle">ECR</text>
           <rect class="node-soft" x="532" y="238" width="96" height="38" rx="8"/><text class="node-title" x="580" y="262" text-anchor="middle">SSM</text>
-          <rect class="node-core" x="680" y="226" width="160" height="54" rx="9"/><text class="node-title-light" x="760" y="251" text-anchor="middle">EC2 Docker</text><text class="node-copy-light" x="760" y="270" text-anchor="middle">/health · 최대 30회</text>
+          <rect class="node-core" x="680" y="226" width="160" height="54" rx="9"/><text class="node-title-light" x="760" y="251" text-anchor="middle">EC2 Docker</text><text class="node-copy-light" x="760" y="270" text-anchor="middle">정상 응답 확인</text>
           <path class="connector-green" d="M168 257 H220" marker-end="url(#knowva-deploy-arrow)"/><path class="connector-green" d="M332 257 H384" marker-end="url(#knowva-deploy-arrow)"/><path class="connector-green" d="M480 257 H532" marker-end="url(#knowva-deploy-arrow)"/><path class="connector-green" d="M628 257 H680" marker-end="url(#knowva-deploy-arrow)"/>
           <path class="connector-green" d="M840 253 H865 V218 H610 V115 H585" marker-end="url(#knowva-deploy-arrow)"/><text class="connector-label" x="618" y="212">release</text>
         </svg>
       </div>
       <div class="metric-bar" aria-label="Knowva 협업 성과">
         <div class="metric-title">협업</div>
-        <div><strong>197개</strong>GitHub PR 관리</div>
+        <div><strong>197건</strong>팀 전체 PR 리뷰·병합 관리</div>
         <div><strong>7명</strong>팀 프로젝트 리딩</div>
         <div><strong>최우수상</strong>에이콘아카데미 최종 프로젝트</div>
       </div>
     </section>
 
-    <section class="project-page project-continuation" aria-labelledby="knowva-implementation-heading">
+    <section class="project-page project-continuation knowva-detail" aria-labelledby="knowva-implementation-heading">
       <h3 id="knowva-implementation-heading" class="section-title">담당 기능</h3>
       <div class="detail-grid">
-        <article class="detail-card"><h4>AI 코딩테스트</h4><ul><li>OpenAI API 기반 문제·테스트케이스 생성</li><li>CodeMirror 6 코드 실행 뒤 제출 가능하도록 상태 제어</li><li>답안·실행 결과·채점·분석 report 연결</li></ul></article>
-        <article class="detail-card"><h4>분석 상태 관리</h4><ul><li>시험 결과·풀이 이력 기반 분석 요청</li><li>request token·성공 report로 중복 생성 차단</li><li>실패한 분석 요청만 재시도 가능하게 분리</li></ul></article>
-        <article class="detail-card"><h4>공통 모듈·문서</h4><ul><li>response/error/validation/idempotency/config</li><li>개발 명세·DDL·sample data 최신화</li><li>공통 구현 기준을 팀에 공유</li></ul></article>
-        <article class="detail-card"><h4>배포·협업</h4><ul><li>GitHub Actions·OIDC 기반 CI/CD</li><li>private S3는 same-origin endpoint에서 권한 확인 후 streaming</li><li>ECR·SSM·EC2 Docker 운영과 PR 197개 관리</li></ul></article>
+        <article class="detail-card"><h4>AI 코딩테스트</h4><ul><li>OpenAI API 기반 문제·테스트케이스 생성</li><li>코드 실행·제출·채점 결과를 분석 결과와 연결</li></ul></article>
+        <article class="detail-card"><h4>AI 결과 분석</h4><ul><li>시험 결과·풀이 이력 기반 분석 요청</li><li>분석 결과 잠금과 중복 저장 방지로 중복 생성 차단</li></ul></article>
+        <article class="detail-card"><h4>배포·파일 접근</h4><ul><li>GitHub Actions·OIDC 기반 CI/CD</li><li>private S3 권한 확인과 EC2 Docker 배포 후 <span class="nowrap">정상 응답 확인</span></li></ul></article>
+        <article class="detail-card"><h4>협업 운영</h4><ul><li>공통 response·error·validation 기준 수립</li><li>팀 전체 PR 197건 리뷰·병합 관리와 일정 조율</li></ul></article>
       </div>
-      <h3 class="section-title">기술적으로 해결한 문제</h3>
+      <h3 class="section-title">문제 해결 사례</h3>
       <div class="issue-list">
-        <article class="issue"><strong>정답 노출</strong><div><p>문제 생성 raw 응답에는 정답 로직이 포함될 수 있어 시험 화면과 분석 프롬프트에 그대로 <span class="nowrap">전달할 수 없었습니다.</span></p><p><span class="label">해결</span> raw 응답과 학습자용 TODO starter code를 분리해 평가 데이터의 노출 범위를 제한했습니다.</p></div></article>
-        <article class="issue"><strong>운영 보안·파일 접근</strong><div><p>배포 자격 증명과 사용자 업로드 파일을 브라우저에 직접 노출하지 않아야 했습니다.</p><p><span class="label">해결</span> OIDC IAM Role로 long-lived key를 제거하고, private S3 object는 서버의 same-origin streaming으로 제공했습니다.</p></div></article>
+        <article class="issue"><strong>정답 데이터 노출 방지</strong><div><p>AI 원본 응답의 정답 로직을 시험·분석 화면에 그대로 전달할 수 없었습니다.</p><p><span class="label">해결</span> 원본은 서버에 보관하고, 학습자·분석 AI에는 TODO starter code만 전달했습니다.</p></div></article>
+        <article class="issue"><strong>분석 요청 중복 방지</strong><div><p>동일 시험 결과의 반복 요청은 외부 API 호출과 분석 결과를 중복 생성할 수 있었습니다.</p><p><span class="label">해결</span> 분석 결과 잠금과 중복 저장 방지로 완료된 분석은 재사용하고 실패 요청만 재시도했습니다.</p></div></article>
+        <article class="issue"><strong>배포 자격 증명 보호</strong><div><p>장기 AWS access key를 CI에 저장하지 않고 배포 권한을 관리해야 했습니다.</p><p><span class="label">해결</span> OIDC IAM Role의 단기 권한으로 ECR·SSM·EC2 배포를 수행했습니다.</p></div></article>
       </div>
       <div class="image-grid" aria-label="Knowva 대표 화면">
         <figure><img src="assets/knowva-coding-test.png" alt="Knowva AI 코딩테스트 코드 작성 화면"><figcaption>AI 코딩테스트 코드 작성</figcaption></figure>
@@ -340,10 +360,18 @@
       </div>
     </section>
 
-    <section class="project-page" aria-labelledby="studylog-heading">
+    <section class="project-page studylog-page" aria-labelledby="studylog-heading">
       <div class="project-head">
-        <div><h2 id="studylog-heading">StudyLog · 학습 기록 블로그 플랫폼</h2><p class="meta project-meta"><span><b>기관</b>에이콘아카데미</span><span><b>인원</b>5명</span><span><b>역할</b>팀원</span><span><b>기간</b>2026.05</span></p></div>
+        <div><h2 id="studylog-heading">StudyLog · 학습 기록 블로그 플랫폼</h2><p class="meta project-meta"><span><b>기관</b>에이콘아카데미</span><span><b>인원</b>5명</span><span><b>역할</b>백엔드 개발</span><span><b>기간</b>2026.05</span></p></div>
         <ul class="project-links"><li><a class="project-link" href="https://github.com/SEUIL/acorncampus_studyLog"><svg class="link-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="6" cy="6" r="2.4"/><circle cx="18" cy="18" r="2.4"/><circle cx="18" cy="6" r="2.4"/><path d="M8.4 6h7.2M6 8.4V15a3 3 0 0 0 3 3h6.6"/></svg><span>GitHub Repository</span></a></li></ul>
+      </div>
+      <p class="project-tagline">Servlet/JSP·JDBC·Oracle 기반 학습 기록 서비스에서 댓글·반응·신고 API와 관리자 승인 transaction을 구현</p>
+      <ul class="chips" aria-label="StudyLog 사용 기술"><li>Java 17</li><li>Servlet/JSP</li><li>JDBC</li><li>Oracle 19c</li><li>Maven</li><li>Vanilla JS</li><li>Session 인증</li></ul>
+      <h3 class="section-title">핵심 구현과 해결한 문제</h3>
+      <div class="decision-grid">
+        <article class="decision"><h4>계층형 댓글 조립</h4><p>flat 댓글을 <code>commentId</code> Map으로 인덱싱해 부모·자식 트리로 조립하고, 대댓글 CRUD와 AJAX JSON 응답을 구현했습니다.</p></article>
+        <article class="decision"><h4>좋아요·싫어요 상태 처리</h4><p>무반응 등록·같은 반응 취소·반대 반응 전환을 분기해 게시글·댓글별 count와 내 반응 상태를 함께 반환했습니다.</p></article>
+        <article class="decision"><h4>신고 승인 일관성</h4><p>콘텐츠 soft delete와 신고 상태 변경을 transaction으로 묶고, 실패 시 rollback해 중간 상태를 방지했습니다.</p></article>
       </div>
       <div class="diagram-panel" aria-label="StudyLog 요청 처리와 댓글 신고 도메인 구조도">
         <h3>요청 처리·도메인 구조</h3>
@@ -357,7 +385,7 @@
           <path class="connector" d="M170 97 H230" marker-end="url(#studylog-arrow)"/><path class="connector" d="M375 97 H435" marker-end="url(#studylog-arrow)"/>
           <text class="lane-label" x="35" y="166">DOMAIN RESPONSIBILITY</text>
           <rect class="node-soft" x="220" y="182" width="132" height="43" rx="7"/><text class="node-title" x="286" y="209" text-anchor="middle">댓글 트리 · Map</text>
-          <rect class="node-soft" x="385" y="182" width="132" height="43" rx="7"/><text class="node-title" x="451" y="209" text-anchor="middle">반응 상태 전이</text>
+          <rect class="node-soft" x="385" y="182" width="132" height="43" rx="7"/><text class="node-title" x="451" y="209" text-anchor="middle">좋아요·싫어요 처리</text>
           <rect class="node-red" x="550" y="182" width="132" height="43" rx="7"/><text class="node-title" x="616" y="209" text-anchor="middle">신고 transaction</text>
           <rect class="node" x="670" y="65" width="95" height="64" rx="8"/><text class="node-title" x="717" y="92" text-anchor="middle">DAO</text><text class="node-copy" x="717" y="113" text-anchor="middle">JDBC</text>
           <rect class="node-green" x="805" y="65" width="70" height="64" rx="8"/><text class="node-title" x="840" y="92" text-anchor="middle">Oracle</text><text class="node-copy" x="840" y="113" text-anchor="middle">19c</text>
@@ -365,45 +393,49 @@
           <path class="connector-muted" d="M510 137 V162 H286 V182" marker-end="url(#studylog-arrow)"/><path class="connector-muted" d="M510 137 V182 H451" marker-end="url(#studylog-arrow)"/><path class="connector-muted" d="M510 137 V162 H616 V182" marker-end="url(#studylog-arrow)"/>
         </svg>
       </div>
-      <ul class="chips" aria-label="StudyLog 사용 기술"><li>Java 17</li><li>Servlet/JSP</li><li>JDBC</li><li>Oracle 19c</li><li>Maven</li><li>Vanilla JS</li><li>JSP/JSTL</li><li>Session 인증</li><li>BCrypt</li></ul>
-      <h3 class="section-title">담당 기능</h3>
+      <div class="metric-bar" aria-label="StudyLog 백엔드 구현 요약">
+        <div class="metric-title">BACKEND</div>
+        <div><strong>JDBC</strong>명시적 transaction·rollback</div>
+        <div><strong>AJAX</strong>댓글·반응 비동기 처리</div>
+        <div><strong>5명</strong>팀 프로젝트 백엔드 개발</div>
+      </div>
+    </section>
+
+    <section class="project-page project-continuation studylog-detail" aria-labelledby="studylog-implementation-heading">
+      <h3 id="studylog-implementation-heading" class="section-title">담당 기능</h3>
       <div class="detail-grid">
-        <article class="detail-card"><h4>계층형 댓글</h4><ul><li>flat 댓글을 commentId Map으로 인덱싱해 <span class="term-nowrap">부모와 자식</span> 트리 조립</li><li>2-depth 대댓글 CRUD와 soft delete 처리</li><li>AJAX JSON 응답을 상세 JSP에 연결</li></ul></article>
-        <article class="detail-card"><h4>반응 상태 전이</h4><ul><li>무반응은 등록, 같은 반응은 취소, 반대 반응은 전환</li><li>게시글·댓글별 count와 myLike 상태를 함께 반환</li><li>Controller는 JSON 응답, Service는 상태 판단으로 분리</li></ul></article>
-        <article class="detail-card"><h4>신고 처리</h4><ul><li>reporterId·targetType·targetId 조합으로 중복 신고 확인</li><li>게시글·댓글 신고 접수 API를 분리</li><li>관리자 처리 이력과 PENDING/RESOLVED/DISMISSED 상태 관리</li></ul></article>
-        <article class="detail-card"><h4>트랜잭션 경계</h4><ul><li>신고 승인 시 대상 콘텐츠 soft delete와 상태 변경을 단일 transaction으로 처리</li><li>실패 시 rollback하고 Connection을 복구·종료</li><li>DAO에는 JDBC PreparedStatement와 SQL 실행을 한정</li></ul></article>
+        <article class="detail-card"><h4>계층형 댓글</h4><ul><li>flat 댓글을 <code>commentId</code> Map으로 인덱싱해 부모·자식 트리로 조립</li><li>대댓글 CRUD와 AJAX JSON 응답 구현</li></ul></article>
+        <article class="detail-card"><h4>좋아요·싫어요 상태 처리</h4><ul><li>무반응 등록, 같은 반응 취소, 반대 반응 전환 로직 구현</li><li>게시글·댓글별 count와 내 반응 상태를 함께 반환</li></ul></article>
+        <article class="detail-card"><h4>신고 API</h4><ul><li><code>reporterId</code>·대상 유형·대상 ID 조합으로 중복 신고 방지</li><li>신고 접수와 관리자 처리 상태를 분리해 관리</li></ul></article>
+        <article class="detail-card"><h4>신고 승인 transaction</h4><ul><li>콘텐츠 soft delete와 신고 상태 변경을 transaction으로 묶어 처리</li><li>실패 시 rollback해 데이터 중간 상태를 방지</li></ul></article>
       </div>
-    </section>
-
-    <section class="project-page project-continuation studylog-resolution" aria-labelledby="studylog-resolution-heading">
-      <h3 id="studylog-resolution-heading" class="section-title">문제 해결</h3>
+      <h3 class="section-title">문제 해결 사례</h3>
       <div class="issue-list">
-        <article class="issue"><strong>댓글 구조</strong><div><p>댓글 데이터가 flat 목록으로 조회되어 대댓글의 계층을 직접 표현할 수 없었습니다.</p><p><span class="label">해결</span> commentId를 key로 하는 Map을 먼저 구성해 부모 탐색을 O(1)로 처리하고 replies에 조립했습니다.</p></div></article>
-        <article class="issue"><strong>신고 처리 일관성</strong><div><p>신고 승인 시 콘텐츠 삭제와 신고 상태 변경 중 하나만 성공하면 데이터가 불일치할 수 있었습니다.</p><p><span class="label">해결</span> soft delete와 RESOLVED 상태 갱신을 명시적 JDBC transaction·rollback으로 묶었습니다.</p></div></article>
+        <article class="issue"><strong>계층형 댓글 조립</strong><div><p>DB에서 조회한 flat 댓글 목록을 화면 계층으로 다시 조립해야 했습니다.</p><p><span class="label">해결</span> <code>commentId</code> Map으로 댓글을 먼저 인덱싱한 뒤, 부모 ID를 기준으로 자식 목록에 연결했습니다.</p></div></article>
+        <article class="issue"><strong>신고 승인 데이터 일관성</strong><div><p>관리자 승인 중 콘텐츠 삭제와 신고 상태 변경 중 하나만 반영되면 데이터가 불일치할 수 있었습니다.</p><p><span class="label">해결</span> 두 작업을 transaction으로 실행하고 예외 시 rollback해 데이터가 중간 상태로 남지 않게 했습니다.</p></div></article>
       </div>
-      <h3 class="section-title">대표 화면</h3>
       <div class="image-grid" aria-label="StudyLog 대표 화면">
-        <figure><img src="assets/studylog-comments.png" alt="StudyLog AJAX 댓글과 반응 기능 화면"><figcaption>AJAX 댓글·반응 기능</figcaption></figure>
-        <figure><img src="assets/studylog-report.png" alt="StudyLog 신고 및 관리자 처리 화면"><figcaption>신고 및 관리자 처리</figcaption></figure>
+        <figure><img src="assets/studylog-comments.png" alt="StudyLog 계층형 댓글 화면"><figcaption>계층형 댓글·대댓글 처리</figcaption></figure>
+        <figure><img src="assets/studylog-report.png" alt="StudyLog 신고 관리 화면"><figcaption>신고 접수·관리자 처리</figcaption></figure>
       </div>
     </section>
 
-    <section class="project-page managym-page" aria-labelledby="managym-heading">
+    <section class="project-page compact-project managym-page" aria-labelledby="managym-heading">
       <div class="project-head">
-        <div><h2 id="managym-heading">Managym · 운동 코칭 관리 앱</h2><p class="meta project-meta"><span><b>기관</b>부천대학교</span><span><b>인원</b>3명</span><span><b>역할</b>팀장(PM)</span><span><b>기간</b>2024.12–2025.11</span></p></div>
+        <div><h2 id="managym-heading">Managym · 운동 코칭 관리 앱</h2><p class="meta project-meta"><span><b>기관</b>부천대학교</span><span><b>인원</b>3명</span><span><b>역할</b>개발 · 팀장(PM)</span><span><b>기간</b>2024.12–2025.11</span></p></div>
         <ul class="project-links">
           <li><a class="project-link" href="https://github.com/hyunkyumlee/managym"><svg class="link-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="6" cy="6" r="2.4"/><circle cx="18" cy="18" r="2.4"/><circle cx="18" cy="6" r="2.4"/><path d="M8.4 6h7.2M6 8.4V15a3 3 0 0 0 3 3h6.6"/></svg><span>GitHub Repository</span></a></li>
           <li><a class="project-link" href="https://github.com/hyunkyumlee/3rd_pj"><svg class="link-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h5M9 12h6M9 16h6"/></svg><span>문서·발표자료</span></a></li>
           <li><a class="project-link" href="https://youtu.be/eezuH4wDfOA?si=Q7UIiWDhBXQISogn"><svg class="link-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3z"/></svg><span>발표 영상</span></a></li>
         </ul>
       </div>
-      <p class="project-tagline">role별 화면 분기, Firestore 상태 동기화, Agora 영상통화를 구현한 Flutter 앱</p>
-      <ul class="chips" aria-label="Managym 사용 기술"><li>Flutter</li><li>Firebase Auth</li><li>Firestore</li><li>Storage</li><li>Agora RTC</li><li>KakaoPay</li><li>WebView</li></ul>
+      <p class="project-tagline">Flutter·Firebase 기반 역할별 코칭 관리, 실시간 채팅·영상통화, 카카오페이 테스트 결제 흐름을 구현한 앱</p>
+      <ul class="chips" aria-label="Managym 사용 기술"><li>Flutter</li><li>Firebase Auth</li><li>Firestore</li><li>Storage</li><li>Agora RTC</li><li>KakaoPay Test API</li><li>WebView</li></ul>
       <h3 class="section-title">핵심 구현</h3>
       <div class="decision-grid">
-        <article class="decision"><h4>role → 초기 화면 분기</h4><p><code>users/{uid}.role</code>에 user·gymTrainer·onlineTrainer·owner를 저장하고, 가입 직후 각 역할의 container 화면으로 분기했습니다.</p></article>
-        <article class="decision"><h4>회원 활성 상태 projection</h4><p>완료·미사용 이용권의 만료/잔여 횟수와 active PT의 잔여 세션을 조합해 <code>isActive</code>를 계산했습니다.</p></article>
-        <article class="decision"><h4>실시간 데이터 경로</h4><p>1:1 채팅은 결정적 room ID·메시지 하위 컬렉션·Storage 미디어를, 영상통화는 Agora engine과 Firestore room membership을 사용했습니다.</p></article>
+        <article class="decision"><h4>역할별 서비스 진입</h4><p><code>users/{uid}.role</code>로 <span class="nowrap">회원·트레이너·점주</span>를 구분하고, 가입 후 <span class="nowrap">역할별 container</span>로 분기했습니다.</p></article>
+        <article class="decision"><h4>실시간 채팅·영상통화</h4><p>채팅방 ID와 Firestore 메시지 stream·Storage 미디어를 구현하고, <span class="nowrap">Agora room 상태 연동</span>을 추가했습니다.</p></article>
+        <article class="decision"><h4>카카오페이 테스트 결제</h4><p>테스트 환경에서 <span class="nowrap">ready·approve API</span>를 호출하고, WebView 결제 결과 redirect를 처리해 Firestore에 상태를 기록했습니다.</p></article>
       </div>
       <div class="diagram-panel" aria-label="Managym 서비스 구조도">
         <h3>서비스 구조도</h3>
@@ -437,26 +469,16 @@
           <path class="connector-muted" d="M425 150 C450 236 635 242 710 174" marker-end="url(#managym-arrow)"/>
         </svg>
       </div>
-    </section>
-
-    <section class="project-page project-continuation managym-page managym-detail-page" aria-labelledby="managym-detail-heading">
-      <h3 id="managym-detail-heading" class="section-title">담당 기능</h3>
-      <div class="detail-grid">
-        <article class="detail-card"><h4>Firestore 상태 동기화</h4><ul><li><code>gymPasses</code>는 completed·미사용·만료일·잔여 횟수를 조건으로 조회</li><li><code>ptSessions</code>는 active·잔여 세션을 조건으로 조회</li><li>회원 5명씩 <code>Future.wait</code> 처리 후 200ms 간격으로 동기화</li></ul></article>
-        <article class="detail-card"><h4>1:1 채팅·미디어</h4><ul><li>두 uid를 사전순으로 결합해 중복 없는 chat ID 생성</li><li><code>chats/{id}/messages</code>를 createdAt 기준 stream으로 구독</li><li>이미지·동영상은 <code>chat_media/{chatId}/…</code>에 업로드 후 URL 저장</li></ul></article>
-        <article class="detail-card"><h4>영상통화 room 상태</h4><ul><li>카메라·마이크 권한 후 Agora audio/video track 활성화</li><li><code>videoRooms/{channel}/members/{uid}</code>에 참여자·입장 시각 기록</li><li>원격 참여/퇴장 callback과 ordered data stream을 연결</li></ul></article>
-        <article class="detail-card"><h4>결제·출석 callback</h4><ul><li>WebView navigation delegate에서 승인·취소·실패 redirect를 가로채 <code>pg_token</code> 추출</li><li>결제와 온라인 트레이너 membership 문서를 분리해 상태 조회</li><li>일자 범위 query로 당일 중복 출석을 차단하고 30일 연속 출석을 계산</li></ul></article>
-      </div>
-      <h3 class="section-title">대표 화면</h3>
-      <div class="image-grid" aria-label="Managym 대표 화면과 기능 흐름">
-        <figure class="managym-figure"><img src="assets/managym-owner-home.png" alt="Managym 점주 홈 화면"><figcaption>role별 화면 분기의 점주 container</figcaption></figure>
-        <figure class="managym-figure"><img src="assets/managym-feature-tree.png" alt="Managym 사용자, 트레이너, 점주, 관리자 역할별 기능도"><figcaption>원본 기능도: 역할별 기능·화면 흐름</figcaption></figure>
+      <h3 class="section-title">대표 화면·기능도</h3>
+      <div class="image-grid managym-screens" aria-label="Managym 대표 화면과 기능도">
+        <figure><img src="assets/managym-owner-home.png" alt="Managym 점주 홈 실제 앱 화면"><figcaption>점주 홈 실제 앱 화면</figcaption></figure>
+        <figure><img src="assets/managym-feature-tree.png" alt="Managym 주요 기능 구성도"><figcaption>주요 기능 구성도</figcaption></figure>
       </div>
     </section>
 
-    <section class="project-page" aria-labelledby="oosasd-heading">
+    <section class="project-page compact-project" aria-labelledby="oosasd-heading">
       <div class="project-head">
-        <div><h2 id="oosasd-heading">엘리베이터형 자판기 시스템</h2><p class="meta project-meta"><span><b>기관</b>부천대학교</span><span><b>인원</b>5명</span><span><b>역할</b>SRS~AM 팀장 · RTM 담당(PM)</span><span><b>기간</b>2025.03–06</span></p></div>
+        <div><h2 id="oosasd-heading">엘리베이터형 자판기 시스템 설계</h2><p class="meta project-meta"><span><b>기관</b>부천대학교</span><span><b>인원</b>5명</span><span><b>역할</b>SRS~AM 팀장 · RTM 담당(PM)</span><span><b>기간</b>2025.03–06</span></p></div>
         <ul class="project-links"><li><a class="project-link" href="https://github.com/hyunkyumlee/OOSASD"><svg class="link-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="6" cy="6" r="2.4"/><circle cx="18" cy="18" r="2.4"/><circle cx="18" cy="6" r="2.4"/><path d="M8.4 6h7.2M6 8.4V15a3 3 0 0 0 3 3h6.6"/></svg><span>GitHub Repository</span></a></li></ul>
       </div>
       <div class="diagram-panel" aria-label="OOSASD 요구사항부터 검증까지의 산출물 추적 구조도">
@@ -479,26 +501,18 @@
           <path class="connector-green" d="M811 181 V145 Q811 134 785 122" marker-end="url(#oosasd-check)"/>
         </svg>
       </div>
-      <ul class="chips" aria-label="OOSASD 사용 도구와 산출물"><li>UML</li><li>Draw.io</li><li>BM</li><li>RM</li><li>SRD</li><li>SRS</li><li>AM</li><li>SDD</li><li>RTM</li></ul>
+      <ul class="chips" aria-label="OOSASD 사용 도구와 산출물"><li>UML</li><li>Draw.io</li><li>SRS</li><li>AM</li><li>SDD</li><li>RTM</li></ul>
       <h3 class="section-title">기술 산출물</h3>
       <div class="detail-grid">
-        <article class="detail-card"><h4>비즈니스 모델 13종</h4><ul><li>BMD-01~13: 상품 선택·결제·엘리베이터 이동·안전 배출</li><li>고장 감지·알림, 재고 모니터링·임계치 알림, 판매 로그</li><li>정상 흐름과 품절·결제 실패·timeout·이송 장애 예외 흐름 명세</li></ul></article>
-        <article class="detail-card"><h4>BCE·동적 모델</h4><ul><li>Boundary·Control·Entity로 UI·흐름 제어·상태 데이터를 분리</li><li>클래스·시퀀스·통신·상태 다이어그램으로 메시지 순서와 상태 전이 기술</li><li>상품 선택·결제·이송·배출 간 include 관계를 모델링</li></ul></article>
-        <article class="detail-card"><h4>문서 리딩·추적성 관리</h4><ul><li>SRS~AM 문서 작성·검토를 리딩하고 RTM <span class="nowrap">작성·관리</span> 담당</li><li>문서 간 일관성 피드백 후 공통 서식·식별자 체계로 전 문서 재작성</li><li>요구사항 ID별로 산출물과 검증 항목을 순차 점검</li></ul></article>
-        <article class="detail-card"><h4>성과</h4><ul><li>요구사항부터 분석·설계·검증까지 문서 흐름 정렬</li><li>SRS·AM 3차, SDD 3차, RTM 8차 개정 관리</li><li>A+ 성적</li></ul></article>
-      </div>
-    </section>
-
-    <section class="project-page project-continuation oosasd-resolution" aria-labelledby="oosasd-resolution-heading">
-      <h3 id="oosasd-resolution-heading" class="section-title">문제 해결</h3>
-      <div class="issue-list">
-        <article class="issue"><strong>안전 배출</strong><div><p>낙하 방식 자판기의 상품 파손·걸림 문제를 기능 흐름과 예외 처리에 반영해야 했습니다.</p><p><span class="label">해결</span> 결제 완료 이후에만 상품 위치 계산·엘리베이터 이동·도착 확인·수평 이송·배출로 이어지도록 모델링했습니다.</p></div></article>
-        <article class="issue"><strong>문서 일관성</strong><div><p>문서별 서식과 식별자 표현이 달라 추적성이 떨어진다는 교수 피드백을 받았습니다.</p><p><span class="label">해결</span> 전 문서를 공통 서식으로 재작성하고, 요구사항 ID별로 SRS→AM→SDD→RTM을 순차 검증해 <span class="nowrap">문서 간 연결성</span>을 높였습니다.</p></div></article>
+        <article class="detail-card"><h4>요구사항·설계 모델링</h4><ul><li>상품 선택·결제·이송·안전 배출의 정상·예외 흐름을 SRS로 명세</li><li>BCE·클래스·시퀀스·상태 다이어그램으로 설계 근거를 연결</li></ul></article>
+        <article class="detail-card"><h4>문서 리딩·RTM 관리</h4><ul><li>SRS~AM 작성·검토를 리딩하고 RTM 운영을 담당</li><li>요구사항 ID별로 SRS → AM → SDD → RTM을 순차 검증</li></ul></article>
+        <article class="detail-card"><h4>문서 일관성 개선</h4><ul><li>교수 피드백 후 전 문서를 공통 서식·식별자 체계로 재작성</li><li>문서 간 연결성을 높여 SRS·AM 3차, SDD 3차, <span class="nowrap">RTM 8차 개정 관리</span></li></ul></article>
+        <article class="detail-card"><h4>성과</h4><ul><li>요구사항부터 검증까지 추적 가능한 산출물 흐름 정렬</li><li>A+ 성적</li></ul></article>
       </div>
       <h3 class="section-title">분석 모델 산출물</h3>
       <div class="image-grid oosasd-evidence-grid" aria-label="OOSASD 분석 모델 산출물">
-        <figure class="oosasd-figure oosasd-figure--toc"><div class="doc-capture"><img src="assets/oosasd-am-page-03-word-capture.png" alt="AM 문서 목차 페이지"></div><figcaption>AM: 요구·유스케이스·BCE·클래스·RTM 구성</figcaption></figure>
-        <figure class="oosasd-figure oosasd-figure--bce"><div class="doc-capture"><img src="assets/oosasd-am-page-36-word-capture.png" alt="AM 문서 클래스 명세서 페이지"></div><figcaption>AM: 상품 선택의 BCE 책임 분리</figcaption></figure>
+        <figure><img src="assets/oosasd-am-page-03-word-capture.png" alt="OOSASD AM 문서 목차 페이지"><figcaption>AM 문서 구조·목차</figcaption></figure>
+        <figure><img src="assets/oosasd-am-page-36-word-capture.png" alt="OOSASD AM 클래스 명세 페이지"><figcaption>클래스 다이어그램 명세</figcaption></figure>
       </div>
     </section>
 
