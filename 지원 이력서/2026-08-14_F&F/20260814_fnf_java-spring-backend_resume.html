@@ -39,14 +39,13 @@
     p { margin-bottom: 2.5mm; }
     a { color: inherit; text-underline-offset: 1.5px; }
     code { font-family: var(--mono); font-size: 0.94em; word-break: break-all; }
-    .cover-header { display: grid; grid-template-areas: "main photo" "contact contact"; grid-template-columns: minmax(0, 1fr) 27mm; column-gap: var(--space-4); row-gap: 1.8mm; align-items: center; padding-bottom: var(--space-3); border-bottom: 3px solid var(--blue); }
+    .cover-header { display: grid; grid-template-areas: "main" "contact"; grid-template-columns: minmax(0, 1fr); row-gap: 2.4mm; align-items: start; padding-bottom: var(--space-3); border-bottom: 3px solid var(--blue); }
     .cover-main { grid-area: main; min-width: 0; }
     .name-ko { display: block; }
     .name-en { display: block; margin-top: 1.2mm; color: var(--muted); font-size: 10.8pt; font-weight: 700; letter-spacing: 0.01em; }
     .role { margin: 0; color: var(--blue); font-size: 12.2pt; font-weight: 700; }
     .contact { grid-area: contact; display: flex; flex-wrap: nowrap; gap: 0.8mm 3mm; margin: 0; padding: 0; color: var(--muted); font-size: 9.5pt; line-height: 1.35; letter-spacing: -0.01em; list-style: none; text-align: left; }
     .contact li { white-space: nowrap; }
-    .photo-placeholder { grid-area: photo; display: grid; place-items: center; width: 27mm; height: 35mm; border: 1.5px dashed var(--blue-line); background: var(--card); color: var(--muted); font-size: 10pt; font-weight: 700; }
     .intro-summary { margin: 3.5mm 0 4.5mm; padding: 3.2mm 4mm; border: 1px solid #e0ebf3; border-left: 3px solid var(--blue); background: var(--blue-soft); }
     .intro-summary ul { display: grid; grid-template-columns: 1fr; gap: 1.2mm; margin: 0; padding: 0; list-style: none; }
     .intro-summary li { position: relative; padding-left: 3.2mm; color: var(--blue-deep); font-size: 9.8pt; font-weight: 700; line-height: 1.34; }
@@ -204,7 +203,7 @@
     @media screen and (max-width: 700px) {
       .resume { padding: 6mm 4mm; }
       .project-head, .project-row, .credential-grid, .decision-grid, .detail-grid, .image-grid, .metric-bar { display: block; }
-      .cover-header { grid-template-columns: minmax(0, 1fr) 25mm; column-gap: 4mm; row-gap: 2.4mm; align-items: start; }
+      .cover-header { grid-template-columns: minmax(0, 1fr); row-gap: 2.4mm; align-items: start; }
       .contact { flex-wrap: wrap; gap: 1.2mm 2.4mm; margin: 0; text-align: left; }
       .project-links { margin-top: 3mm; text-align: left; }
       .portfolio-separator { grid-template-columns: 1fr; gap: 1mm; }
@@ -212,6 +211,9 @@
       .outcome { margin-top: 3mm; padding: 3mm 0 0; border-top: 1px solid var(--line); border-left: 0; }
       .metric-bar > div { border-right: 0; border-bottom: 1px solid var(--line); }
       .architecture-diagram { height: auto; min-height: 44mm; }
+      .diagram-panel { overflow-x: auto; }
+      .diagram-panel::after { display: block; margin-top: 2mm; color: var(--muted); content: "좌우로 밀어 전체 구조 보기"; font-size: 9pt; text-align: right; }
+      .architecture-diagram { min-width: 700px; }
     }
 
     @media print {
@@ -245,7 +247,6 @@
         <h1><span class="name-ko">이현겸</span><span class="name-en">Lee Hyeon Gyeom · 2003년생</span></h1>
         <p class="role">Java/Spring 백엔드 개발자</p>
       </div>
-      <div class="photo-placeholder" aria-label="증명사진 자리">사진</div>
       <ul class="contact" aria-label="연락처">
         <li>경기도 광주</li>
         <li>010-9963-7776</li>
@@ -266,8 +267,8 @@
       <h2 id="project-summary-heading">프로젝트</h2>
       <p class="portfolio-intro">주요 프로젝트별 담당 기능, 기술적 문제 해결, 구현 결과를 정리했습니다.</p>
       <article class="project-row featured-project">
-        <div><p class="project-badge">대표 백엔드 프로젝트</p><h3>Knowva · E 학습터 플랫폼</h3><p class="meta project-meta"><span><b>기관</b>에이콘아카데미</span><span><b>인원</b>7명</span><span><b>역할</b>백엔드 개발 · 팀장(PM)</span><span><b>기간</b>2026.06–07</span></p><p class="tech">Java 17 · Spring Boot · MyBatis · MySQL · OpenAI API · <span class="nowrap">GitHub Actions</span> · Docker · AWS</p></div>
-        <div class="outcome"><p>AI 코딩테스트·분석 기능 개발</p><p>OIDC CI/CD · <span class="nowrap">팀 PR 197건 리뷰·병합 관리</span></p></div>
+        <div><p class="project-badge">대표 백엔드 프로젝트</p><h3>Knowva · E 학습터 플랫폼</h3><p class="meta project-meta"><span><b>기관</b>에이콘아카데미</span><span><b>인원</b>7명</span><span><b>역할</b>백엔드 개발 · 팀장(PM)</span><span><b>기간</b>2026.06–07</span></p><p class="tech">Java 17 · Spring Boot · MyBatis · MySQL<br><span class="nowrap">OpenAI API · GitHub Actions · Docker · AWS</span></p></div>
+        <div class="outcome"><p><span class="nowrap">AI 코딩테스트·분석 기능</span> 개발</p><p><span class="nowrap">OIDC CI/CD 기반 자동 배포</span><br><span class="nowrap">팀 PR 197건 리뷰·병합 관리</span></p></div>
       </article>
       <article class="project-row">
         <div><h3>StudyLog · 학습 기록 블로그 플랫폼</h3><p class="meta project-meta"><span><b>기관</b>에이콘아카데미</span><span><b>인원</b>5명</span><span><b>역할</b>백엔드 개발</span><span><b>기간</b>2026.05</span></p><p class="tech">Java 17 · Servlet/JSP · JDBC · Oracle 19c · Vanilla JS</p></div>
@@ -306,7 +307,7 @@
           <li><a class="project-link" href="https://app.notion.com/p/E-Knowva-37b04ef58e2a803287a3e65d4ec452b9"><svg class="link-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h5M9 12h6M9 16h6"/></svg><span>노션 산출물</span></a></li>
         </ul>
       </div>
-      <p class="project-tagline">Spring Boot·MyBatis·MySQL 기반 AI 코딩테스트·분석 기능과 <span class="nowrap">AWS CI/CD 배포</span>를 구현한 웹 서비스</p>
+      <p class="project-tagline">Spring Boot·MyBatis·MySQL 기반 <span class="nowrap">AI 코딩테스트·분석 기능</span>과 <span class="nowrap">AWS CI/CD 배포</span>를 구현한 웹 서비스</p>
       <ul class="chips" aria-label="Knowva 사용 기술"><li>Java 17</li><li>Spring Boot</li><li>MyBatis</li><li>MySQL</li><li>Spring MVC</li><li>Thymeleaf</li><li>OpenAI API</li><li>GitHub Actions</li><li>Docker</li><li>AWS EC2/RDS/S3</li><li>ECR</li><li>SSM</li></ul>
 
       <h3 class="section-title">핵심 구현과 해결한 문제</h3>
@@ -530,33 +531,33 @@
       <h2 id="self-introduction-heading">자기소개서</h2>
       <article>
         <h3>지원동기</h3>
-        <p class="meta">AI 기능과 업무 시스템을 안정적으로 연결하는 Java/Spring 백엔드 개발자</p>
-        <p>서비스의 화면 뒤에서는 주문, 재고, 고객 정보처럼 사업을 움직이는 데이터가 정확하게 흐르고 있어야 한다고 생각합니다. F&amp;F의 Java/Spring 기반 ERP·AI 시스템 개발 직무는 기능 개발뿐 아니라 RDBMS 설계, API, 협업과 운영을 함께 다룬다는 점에서 제가 백엔드를 배우고 프로젝트로 검증해 온 방향과 맞닿아 있습니다.</p>
-        <p>Knowva에서 Spring Boot·MyBatis·MySQL 기반 서비스에 OpenAI API를 연동하고, GitHub Actions·Docker·AWS로 배포 환경을 구축했습니다. StudyLog에서는 JDBC와 Oracle을 사용해 신고 승인 시 콘텐츠 soft delete와 신고 상태 변경을 하나의 transaction으로 묶고, 실패하면 rollback해 데이터가 중간 상태로 남지 않도록 구현했습니다.</p>
-        <p>Java/Spring·RDBMS·GitHub 협업과 LLM API 활용 경험을 요구하는 이번 직무에서, 기능을 구현한 뒤 운영 환경까지 확인해 온 경험을 ERP와 AI 시스템의 신뢰도 높은 백엔드 개발에 연결하고 싶습니다.</p>
+        <p class="meta">업무 데이터의 상태를 정확히 연결하고, AI 기능을 안정적으로 운영하는 백엔드 개발자</p>
+        <p>F&amp;F 디지털본부가 상품 기획부터 글로벌 주문, 생산·물류·판매까지의 업무를 시스템과 데이터로 연결하고, 축적한 데이터를 AI 고도화에 활용한다는 방향에 주목했습니다. 업무 시스템은 한 화면이 아니라 여러 부서의 데이터와 처리 상태가 맞물리기 때문에, 변경이 끝까지 일관되게 반영되는지가 신뢰도를 좌우한다고 생각합니다.</p>
+        <p>StudyLog에서 신고 승인 시 콘텐츠 soft delete와 신고 상태 변경을 하나의 transaction으로 묶고, 예외가 발생하면 rollback하도록 구현했습니다. 서로 연결된 상태 변경이 일부만 반영되면 운영 데이터가 중간 상태로 남는다는 점을 경험하며, 처리 순서와 실패 시 동작까지 함께 설계하는 습관을 갖췄습니다.</p>
+        <p>Knowva에서는 Spring Boot·MyBatis·MySQL 기반 서비스에 OpenAI API를 연동했습니다. AI 원본 응답은 서버에 보관하고 학습자에게는 TODO starter code만 전달해 정답 노출을 막았으며, 이미 생성된 분석은 재사용하고 실패한 요청만 다시 처리해 외부 API 호출과 결과 저장의 중복을 줄였습니다. F&amp;F에서도 업무 규칙과 데이터 흐름을 먼저 이해한 뒤, AI 기능을 신뢰할 수 있는 운영 흐름으로 연결하겠습니다.</p>
       </article>
 
       <article>
         <h3>업무관련 역량</h3>
-        <p class="meta">요구사항부터 데이터·배포까지 확인하는 백엔드 구현 경험</p>
-        <p>객체지향시스템분석및설계 과목에서 요구사항을 설계와 검증 항목으로 연결해 프로젝트를 진행했습니다. 문서 간 내용이 다르게 해석된다는 피드백을 받은 뒤에는 분석·설계 문서의 형식과 식별자를 통일하고, 요구사항별로 순서대로 확인했습니다. 이 경험을 통해 개발 전 업무 흐름과 데이터가 어떤 조건에서 바뀌는지 먼저 점검하는 습관을 갖췄습니다.</p>
-        <p>Knowva에서는 OpenAI API 기반 코딩테스트·분석 기능을 구현했습니다. AI가 생성한 문제 응답에 정답 로직이 포함될 수 있어, 원본 응답은 서버에 보관하고 사용자에게는 TODO starter code만 전달하도록 분리했습니다. 동일 시험 결과의 분석 요청은 이미 생성한 결과를 재사용하고 실패한 요청만 다시 처리하도록 해, 외부 API 호출과 결과 저장이 중복되지 않게 했습니다.</p>
-        <p>배포 과정에서는 GitHub Actions를 활용해 장기 access key 없이 자동 배포할 수 있도록 권한을 분리하고, Docker 기반으로 서비스를 배포한 뒤 실제 요청이 정상 처리되는지 확인했습니다. 또한 7명 팀에서 공통 예외 처리 방식과 응답 형식을 명세하고, 팀 전체 PR 197건을 리뷰·병합했습니다. 코드가 바뀔 때 기능뿐 아니라 다른 화면과 API에 미칠 영향까지 확인하는 습관을 만들었습니다.</p>
+        <p class="meta">요구사항을 API·데이터 변경·검증 기준으로 바꾸는 Java/Spring 백엔드 구현 경험</p>
+        <p>객체지향시스템분석및설계 프로젝트에서는 요구사항을 설계와 검증 항목으로 연결했습니다. 문서마다 같은 요구사항이 다르게 해석된다는 피드백을 받은 뒤에는 SRS부터 AM까지 서식과 식별자를 통일하고, 요구사항 ID별로 설계·검증 항목을 순차 확인했습니다. 구현 전에 업무 규칙, 정상 흐름, 예외 조건을 분리해 확인하는 기준이 되었습니다.</p>
+        <p>Knowva에서는 Spring Boot·MyBatis·MySQL로 AI 코딩테스트·분석 기능을 개발했습니다. 사용자에게 필요한 데이터와 서버에서만 관리해야 할 데이터를 분리하고, 분석 요청의 성공·실패 상태에 따라 기존 결과 재사용과 재시도를 구분했습니다. 단순히 AI 응답을 보여주는 데서 그치지 않고, 결과가 서비스 데이터로 안전하게 반영되도록 구현했습니다.</p>
+        <p>배포 과정에서는 GitHub Actions와 OIDC 단기 권한으로 장기 access key 없이 자동 배포 환경을 구성하고, <span class="nowrap">Docker 배포 후</span> 실제 요청을 확인했습니다. 7명 팀에서는 공통 예외 처리와 응답 형식을 정리하고 팀 전체 PR 197건을 <span class="nowrap">리뷰·병합했습니다.</span> 기능 변경이 다른 API와 화면에 미칠 영향을 함께 확인하며 코드 품질을 관리했습니다.</p>
       </article>
 
       <article class="self-intro-page-break">
         <h3>성격 및 장단점</h3>
         <p class="meta">차분히 정리하고, 팀의 흐름을 먼저 살피는 협업 방식</p>
         <p>저의 강점은 모호한 상황에서도 감정적으로 결론을 서두르기보다, 필요한 정보를 확인한 뒤 다음 행동을 정하는 점입니다. 팀 프로젝트에서 일정이나 구현 방향에 의견이 갈릴 때에는 각자의 이유를 먼저 듣고, 모두가 이해할 수 있는 실행 순서로 정리하려 했습니다. 그래서 팀장일 때에는 조율 역할을 맡되, 팀원으로 참여할 때도 리더의 의도와 팀의 우선순위를 먼저 파악하려고 합니다.</p>
-        <p>팀장으로서 PR 197건의 리뷰·병합과 일정을 관리했지만, 관리 역할보다 팀이 막히지 않도록 필요한 개발 작업을 직접 맡았습니다. 구현 경험이 있어 일정 조율에서도 작업 난이도와 검토 시간을 함께 고려할 수 있었고, 팀원으로 참여할 때에도 맡은 작업이 다른 기능에 미칠 영향을 먼저 확인하는 편입니다.</p>
+        <p>팀장으로서 PR 197건의 리뷰·병합과 일정을 관리했지만, 관리 역할보다 팀이 막히지 않도록 필요한 개발 작업을 직접 맡았습니다. 구현 경험이 있어 일정 조율에서도 작업 난이도와 검토 시간을 함께 고려할 수 있었고, 팀원으로 <span class="nowrap">참여할 때에도</span> 맡은 작업이 다른 기능에 미칠 영향을 먼저 확인하는 편입니다.</p>
         <p>한 가지 문제를 깊게 분석할수록 전체 작업의 우선순위를 놓칠 수 있다는 점은 보완하고 있습니다. 작업을 기능 단위로 나누고 완료 기준과 검토 시점을 먼저 정해, 원인을 충분히 확인하면서도 다음 작업과 팀의 일정을 함께 관리합니다.</p>
       </article>
 
       <article>
         <h3>입사 후 포부</h3>
         <p class="meta">업무 데이터의 정확성과 운영 안정성을 높이는 개발자</p>
-        <p>입사 초기에는 F&amp;F의 ERP·AI 시스템이 어떤 업무 흐름과 데이터를 다루는지, 기존 API와 DB 구조, 배포 절차가 어떻게 연결되는지부터 정확히 이해하겠습니다. 작은 수정도 테스트와 로그 확인을 거쳐 반영하고, 예외가 발생하면 재현·원인 분석·수정·검증의 과정을 남기겠습니다.</p>
-        <p>이후에는 Java/Spring과 RDBMS 기반의 기능 개발 역량을 더 깊게 다지고, AI 기능 연동과 배포 환경까지 고려할 수 있는 백엔드 개발자로 성장하겠습니다. 사용자와 현업이 신뢰할 수 있도록 데이터 정합성, 코드 품질, 배포 안전성을 꾸준히 개선하는 구성원이 되겠습니다.</p>
+        <p>입사 초기에는 F&amp;F의 업무별 데이터가 생성·변경·조회되는 흐름과 기존 API·DB·외부 시스템 연동 방식을 정확히 이해하겠습니다. 작은 수정부터 테스트와 로그 확인을 거쳐 반영하고, 예외가 발생하면 재현·원인 분석·수정·검증의 과정을 남기겠습니다. MySQL 기반 설계 경험을 바탕으로 Oracle SQL과 업무 데이터 모델도 빠르게 익히겠습니다.</p>
+        <p>이후에는 Java/Spring과 RDBMS 기반 기능을 유지보수하기 쉬운 구조로 발전시키고, 현업 사용자 피드백을 반영해 데이터 정합성과 운영 편의성을 개선하겠습니다. AI 기능도 결과 생성에만 머물지 않고, 권한·중복 요청·실패 처리까지 고려해 업무 흐름에 안전하게 연결하는 백엔드 개발자가 되겠습니다.</p>
       </article>
     </section>
   </main>
