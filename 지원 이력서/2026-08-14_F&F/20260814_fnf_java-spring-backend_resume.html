@@ -39,13 +39,14 @@
     p { margin-bottom: 2.5mm; }
     a { color: inherit; text-underline-offset: 1.5px; }
     code { font-family: var(--mono); font-size: 0.94em; word-break: break-all; }
-    .cover-header { display: grid; grid-template-areas: "main" "contact"; grid-template-columns: minmax(0, 1fr); row-gap: 2.4mm; align-items: start; padding-bottom: var(--space-3); border-bottom: 3px solid var(--blue); }
+    .cover-header { display: grid; grid-template-areas: "main photo" "contact contact"; grid-template-columns: minmax(0, 1fr) 27mm; column-gap: var(--space-4); row-gap: 1.8mm; align-items: center; padding-bottom: var(--space-3); border-bottom: 3px solid var(--blue); }
     .cover-main { grid-area: main; min-width: 0; }
     .name-ko { display: block; }
     .name-en { display: block; margin-top: 1.2mm; color: var(--muted); font-size: 10.8pt; font-weight: 700; letter-spacing: 0.01em; }
     .role { margin: 0; color: var(--blue); font-size: 12.2pt; font-weight: 700; }
     .contact { grid-area: contact; display: flex; flex-wrap: nowrap; gap: 0.8mm 3mm; margin: 0; padding: 0; color: var(--muted); font-size: 9.5pt; line-height: 1.35; letter-spacing: -0.01em; list-style: none; text-align: left; }
     .contact li { white-space: nowrap; }
+    .profile-photo { grid-area: photo; display: block; width: 27mm; height: 35mm; border: 1px solid var(--blue-line); object-fit: cover; object-position: center; }
     .intro-summary { margin: 3.5mm 0 4.5mm; padding: 3.2mm 4mm; border: 1px solid #e0ebf3; border-left: 3px solid var(--blue); background: var(--blue-soft); }
     .intro-summary ul { display: grid; grid-template-columns: 1fr; gap: 1.2mm; margin: 0; padding: 0; list-style: none; }
     .intro-summary li { position: relative; padding-left: 3.2mm; color: var(--blue-deep); font-size: 9.8pt; font-weight: 700; line-height: 1.34; }
@@ -203,7 +204,7 @@
     @media screen and (max-width: 700px) {
       .resume { padding: 6mm 4mm; }
       .project-head, .project-row, .credential-grid, .decision-grid, .detail-grid, .image-grid, .metric-bar { display: block; }
-      .cover-header { grid-template-columns: minmax(0, 1fr); row-gap: 2.4mm; align-items: start; }
+      .cover-header { grid-template-columns: minmax(0, 1fr) 25mm; column-gap: 4mm; row-gap: 2.4mm; align-items: start; }
       .contact { flex-wrap: wrap; gap: 1.2mm 2.4mm; margin: 0; text-align: left; }
       .project-links { margin-top: 3mm; text-align: left; }
       .portfolio-separator { grid-template-columns: 1fr; gap: 1mm; }
@@ -247,6 +248,7 @@
         <h1><span class="name-ko">이현겸</span><span class="name-en">Lee Hyeon Gyeom · 2003년생</span></h1>
         <p class="role">Java/Spring 백엔드 개발자</p>
       </div>
+      <img class="profile-photo" src="../../assets/이현겸 큰파일.jpg" alt="이현겸 증명사진">
       <ul class="contact" aria-label="연락처">
         <li>경기도 광주</li>
         <li>010-9963-7776</li>
