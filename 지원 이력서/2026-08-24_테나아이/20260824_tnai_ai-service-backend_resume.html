@@ -1,0 +1,557 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>이현겸 | 테나아이 AI 서비스 백엔드 개발 지원서</title>
+  <meta name="description" content="테나아이 AI 서비스 백엔드 개발 직무 지원을 위한 이현겸의 이력서·포트폴리오·자기소개서">
+  <style>
+    :root {
+      --ink: #14202c;
+      --muted: #617083;
+      --blue: #15517e;
+      --blue-deep: #0d3f66;
+      --blue-soft: #edf5fa;
+      --blue-line: #b9d4e7;
+      --line: #d5e0e8;
+      --card: #f6f8fa;
+      --paper: #ffffff;
+      --green: #6f9f4d;
+      --red: #c96d69;
+      --space-1: 1.5mm;
+      --space-2: 2.5mm;
+      --space-3: 4mm;
+      --space-4: 6mm;
+      --space-5: 8mm;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    }
+
+    @page { size: A4; margin: 9mm; }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: var(--paper); font-family: var(--font); font-size: 10.5pt; line-height: 1.5; overflow-wrap: break-word; text-wrap: pretty; word-break: keep-all; }
+    .resume { max-width: 186mm; margin: 0 auto; padding: 10mm 8mm; }
+    h1, h2, h3, h4, p, ul { margin-top: 0; }
+    h1 { margin-bottom: 1mm; font-size: 19pt; line-height: 1.12; letter-spacing: -0.045em; }
+    h2 { margin-bottom: 3mm; font-size: 13.5pt; line-height: 1.22; letter-spacing: -0.02em; }
+    h3 { margin-bottom: 1.5mm; font-size: 12pt; line-height: 1.3; letter-spacing: -0.015em; }
+    h4 { margin-bottom: 2mm; color: var(--blue); font-size: 10.8pt; line-height: 1.3; }
+    p { margin-bottom: 2.5mm; }
+    a { color: inherit; text-underline-offset: 1.5px; }
+    code { font-family: var(--mono); font-size: 0.94em; word-break: break-all; }
+    .cover-header { display: grid; grid-template-areas: "main photo" "contact contact"; grid-template-columns: minmax(0, 1fr) 27mm; column-gap: var(--space-4); row-gap: 1.8mm; align-items: center; padding-bottom: var(--space-3); border-bottom: 3px solid var(--blue); }
+    .cover-main { grid-area: main; min-width: 0; }
+    .name-ko { display: block; }
+    .name-en { display: block; margin-top: 1.2mm; color: var(--muted); font-size: 10.8pt; font-weight: 700; letter-spacing: 0.01em; }
+    .role { margin: 0; color: var(--blue); font-size: 12.2pt; font-weight: 700; }
+    .contact { grid-area: contact; display: flex; flex-wrap: nowrap; gap: 0.8mm 3mm; margin: 0; padding: 0; color: var(--muted); font-size: 9.5pt; line-height: 1.35; letter-spacing: -0.01em; list-style: none; text-align: left; }
+    .contact li { white-space: nowrap; }
+    .profile-photo { grid-area: photo; display: block; width: 27mm; height: 35mm; border: 1px solid var(--blue-line); object-fit: cover; object-position: center; }
+    .intro-summary { margin: 3.5mm 0 4.5mm; padding: 3.2mm 4mm; border: 1px solid #e0ebf3; border-left: 3px solid var(--blue); background: var(--blue-soft); }
+    .intro-summary ul { display: grid; grid-template-columns: 1fr; gap: 1.2mm; margin: 0; padding: 0; list-style: none; }
+    .intro-summary li { position: relative; padding-left: 3.2mm; color: var(--blue-deep); font-size: 9.8pt; font-weight: 700; line-height: 1.34; }
+    .intro-summary li::before { position: absolute; left: 0; color: var(--blue); content: "•"; }
+    section { margin-top: var(--space-4); }
+    .resume > section[aria-labelledby="project-summary-heading"] { margin-top: 8mm; }
+    .resume > section[aria-labelledby="credential-heading"] { margin-top: 10mm; }
+    .section-title { margin-top: var(--space-5); margin-bottom: var(--space-3); padding-bottom: 2mm; border-bottom: 2px solid var(--blue); }
+    .core { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; }
+    .core > div { min-height: 27mm; padding: 2.5mm 3.4mm; border: 1px solid var(--line); border-top: 2.5px solid var(--blue); background: var(--paper); box-shadow: 0 1.2mm 2.2mm rgba(20, 53, 79, 0.08); }
+    .core h3 { margin-bottom: 2mm; color: var(--blue-deep); font-size: 10.7pt; }
+    .core p { margin: 0; color: var(--muted); line-height: 1.48; }
+    .project-row { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(48mm, 0.85fr); gap: var(--space-4); margin-top: 2.2mm; padding: 1.4mm 3.4mm; border: 1.3px solid var(--blue); border-radius: 2.2mm; background: var(--paper); break-inside: avoid-page; }
+    .featured-project { border-width: 2px; border-color: var(--blue-deep); }
+    .project-badge { display: inline-block; margin: 0 0 1.2mm; padding: 0.7mm 1.8mm; background: var(--blue-deep); color: #fff; font-size: 9.4pt; font-weight: 700; line-height: 1.25; }
+    .project-row h3 { margin-bottom: 1mm; }
+    .meta { margin: 0 0 1.6mm; color: var(--muted); font-size: 10pt; line-height: 1.4; }
+    .project-meta { display: flex; flex-wrap: wrap; gap: 0.8mm 3mm; }
+    .project-meta span { white-space: nowrap; }
+    .project-meta b { margin-right: 0.7mm; color: var(--blue-deep); font-weight: 700; }
+    .tech { margin: 0; color: var(--blue-deep); font-size: 10pt; font-weight: 700; line-height: 1.35; }
+    .outcome { display: grid; align-content: center; gap: 1.4mm; padding-left: 4mm; border-left: 1px solid var(--line); color: var(--blue-deep); font-size: 10pt; font-weight: 700; line-height: 1.35; }
+    .outcome p { margin: 0; }
+    .summary-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; }
+    .summary-card { min-height: 21mm; padding: 3mm 2.6mm; background: var(--blue); color: #fff; box-shadow: 0 1.2mm 2.2mm rgba(20, 53, 79, 0.16); text-align: center; }
+    .summary-card strong { display: block; margin-bottom: 1.2mm; font-size: 15pt; line-height: 1.1; }
+    .summary-card span { display: block; color: #e6f2fa; font-size: 9.5pt; line-height: 1.3; }
+    .credential-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; break-inside: avoid-page; }
+    .credential-card { min-height: 0; padding: 2.2mm 3mm; border: 1px solid var(--line); border-top: 2.5px solid var(--blue); background: var(--card); }
+    .credential-card h3 { margin-bottom: 1.4mm; color: var(--blue); font-size: 10.5pt; }
+    .credential-card p { margin: 0 0 1mm; color: var(--ink); font-size: 10pt; line-height: 1.3; }
+    .credential-entry { display: block; margin-top: 1.6mm; }
+    .credential-entry:first-of-type { margin-top: 0; }
+    .credential-entry span { display: block; color: var(--muted); font-size: 9.9pt; line-height: 1.34; }
+    .credential-card strong { color: var(--ink); font-size: 10.5pt; }
+    .label { font-weight: 700; }
+    .portfolio-intro { margin: -1mm 0 3mm; color: var(--muted); font-size: 10.2pt; line-height: 1.4; }
+    .portfolio-separator { display: grid; grid-template-columns: auto 1fr; gap: 4mm; align-items: center; margin: 0 0 5mm; padding: 3mm 0; border-top: 4px solid var(--blue-deep); border-bottom: 1px solid var(--blue-line); }
+    .portfolio-separator > span { color: var(--blue); font-size: 10pt; font-weight: 800; letter-spacing: 0.11em; }
+    .portfolio-separator strong { display: block; color: var(--ink); font-size: 14pt; line-height: 1.15; }
+    .portfolio-separator p { margin: 0.6mm 0 0; color: var(--muted); font-size: 9.8pt; line-height: 1.3; }
+    .nowrap { white-space: nowrap; }
+
+    .project-page,
+    .self-introduction { break-before: page; }
+    .project-page { margin-top: 16mm; }
+    .project-page.project-continuation { margin-top: 10mm; }
+    .project-page.compact-project { margin-top: 12mm; }
+    .project-head { display: flex; justify-content: space-between; gap: var(--space-5); padding-bottom: 3mm; border-bottom: 3px solid var(--blue); }
+    .project-head > div { min-width: 0; }
+    .project-head h2 { margin-bottom: 1mm; font-size: 19pt; letter-spacing: -0.045em; }
+    .project-head .meta { margin: 0; }
+    .project-links { margin: 0; padding: 0; list-style: none; color: var(--muted); font-size: 10pt; line-height: 1.45; text-align: right; }
+    .project-links li { margin-bottom: 1mm; }
+    .project-links li:last-child { margin-bottom: 0; }
+    .project-link { display: inline-flex; align-items: center; justify-content: end; gap: 1.2mm; white-space: nowrap; }
+    .link-icon { width: 3.8mm; height: 3.8mm; flex: 0 0 auto; stroke: var(--blue); stroke-width: 1.8; }
+    .project-tagline { margin: var(--space-4) 0; padding-left: 4mm; border-left: 3px solid var(--blue); color: var(--blue-deep); font-size: 11pt; font-weight: 700; line-height: 1.4; }
+    .chips { display: flex; flex-wrap: wrap; gap: 1.7mm; margin: 0 0 var(--space-4); padding: 0; list-style: none; }
+    .chips li { padding: 1mm 2.2mm; border: 1px solid var(--line); background: var(--card); color: var(--muted); font-size: 9.9pt; line-height: 1.25; }
+    .decision-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; }
+    .decision { min-height: 36mm; padding: 3.5mm; border: 1px solid var(--line); border-top: 2.5px solid var(--blue); background: var(--card); break-inside: avoid-page; }
+    .decision p { margin: 0; line-height: 1.48; }
+    .diagram-panel { margin: var(--space-4) 0; padding: 4mm; border: 1px solid var(--blue-line); border-radius: 2.6mm; background: linear-gradient(135deg, #fbfdff 0%, #eef6fb 100%); break-inside: avoid-page; }
+    .diagram-panel h3 { margin-bottom: 3mm; color: var(--blue-deep); }
+    .architecture-diagram { display: block; width: 100%; height: 52mm; }
+    .architecture-diagram--compact { height: 45mm; }
+    .project-page[aria-labelledby="knowva-design-heading"] .architecture-diagram { height: 62mm; }
+    .managym-page .architecture-diagram--compact { height: 51mm; }
+    .architecture-diagram text { font-family: var(--font); }
+    .architecture-diagram .lane-label { fill: var(--muted); font-size: 15px; font-weight: 700; letter-spacing: 0.04em; }
+    .architecture-diagram .node { fill: var(--paper); stroke: var(--blue-line); stroke-width: 1.5; }
+    .architecture-diagram .node-core { fill: var(--blue-deep); stroke: var(--blue-deep); stroke-width: 1.5; }
+    .architecture-diagram .node-soft { fill: #e8f2f9; stroke: #8fc1e1; stroke-width: 1.5; }
+    .architecture-diagram .node-green { fill: #eef7e5; stroke: #9fc775; stroke-width: 1.5; }
+    .architecture-diagram .node-orange { fill: #fff2de; stroke: #e4ae64; stroke-width: 1.5; }
+    .architecture-diagram .node-red { fill: #fbeceb; stroke: #d98f8b; stroke-width: 1.5; }
+    .architecture-diagram .node-title { fill: var(--blue-deep); font-size: 17px; font-weight: 700; }
+    .architecture-diagram .node-label-sm { fill: var(--blue-deep); font-size: 14px; font-weight: 700; }
+    .architecture-diagram .node-title-light { fill: #ffffff; font-size: 17px; font-weight: 700; }
+    .architecture-diagram .node-copy { fill: var(--muted); font-size: 14px; }
+    .architecture-diagram .node-copy-light { fill: #e5f3fb; font-size: 14px; }
+    .architecture-diagram .connector { fill: none; stroke: #6fa9d0; stroke-width: 2.2; }
+    .architecture-diagram .connector-muted { fill: none; stroke: #9bb4c6; stroke-width: 1.8; stroke-dasharray: 5 4; }
+    .architecture-diagram .connector-green { fill: none; stroke: #7aad58; stroke-width: 2.2; }
+    .architecture-diagram .connector-red { fill: none; stroke: #c96d69; stroke-width: 2.2; }
+    .architecture-diagram .connector-label { fill: var(--blue); font-size: 13px; font-weight: 700; }
+    .metric-bar { display: grid; grid-template-columns: 25mm repeat(3, 1fr); margin-top: var(--space-4); border: 1px solid var(--blue); color: var(--blue-deep); }
+    .metric-bar > div { min-height: 14mm; padding: 2.5mm 3mm; border-right: 1px solid var(--line); }
+    .metric-bar > div:last-child { border-right: 0; }
+    .metric-bar .metric-title { display: grid; place-items: center; background: var(--blue-deep); color: #fff; font-weight: 700; text-align: center; }
+    .metric-bar strong { display: block; font-size: 12pt; line-height: 1.15; }
+
+    .detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+    .detail-card { padding: 3.5mm; border: 1px solid var(--line); background: var(--paper); break-inside: avoid-page; }
+    .detail-card ul { margin: 0; padding-left: 4.4mm; }
+    .detail-card li { margin-bottom: 1.4mm; line-height: 1.44; }
+    .issue-list { display: grid; gap: 3mm; }
+    .issue { display: grid; grid-template-columns: 21mm 1fr; column-gap: 3mm; padding: 3.5mm; border-left: 3px solid var(--blue); background: var(--card); break-inside: avoid-page; }
+    .issue strong { color: var(--blue-deep); }
+    .issue p { margin: 0 0 1.4mm; line-height: 1.45; }
+    .issue p:last-child { margin-bottom: 0; }
+    .image-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; margin-top: var(--space-4); }
+    figure { margin: 0; padding: 2mm; border: 1px solid var(--line); background: var(--paper); break-inside: avoid-page; }
+    figure img { display: block; width: 100%; height: 38mm; object-fit: contain; }
+    figcaption { margin-top: 2mm; color: var(--muted); font-size: 10pt; line-height: 1.3; text-align: center; }
+    .managym-page .decision { min-height: 31mm; padding: 3mm; }
+    .studylog-page .diagram-panel { margin: 4mm 0; }
+    .studylog-detail .detail-grid { gap: 3mm; }
+    .studylog-detail .detail-card { padding: 2.8mm; }
+    .studylog-detail .detail-card li { margin-bottom: 0.9mm; line-height: 1.36; }
+    .studylog-detail .issue-list { gap: 2.4mm; }
+    .studylog-detail .issue { grid-template-columns: 20mm 1fr; padding: 2.8mm; }
+    .studylog-detail .issue p { margin-bottom: 0.7mm; font-size: 10.6pt; line-height: 1.35; }
+    .studylog-detail .image-grid { gap: 3mm; margin-top: 3mm; }
+    .studylog-detail figure { padding: 1mm; }
+    .studylog-detail figure img { height: auto; }
+    .studylog-detail figcaption { margin-top: 1mm; font-size: 9.4pt; }
+    .managym-screens { margin-top: 3mm; }
+    .managym-screens figure { padding: 1.5mm; }
+    .managym-screens figure img { height: 69mm; }
+    .managym-screens figcaption { margin-top: 1mm; font-size: 9.2pt; }
+    .oosasd-evidence-grid { margin-top: 3mm; }
+    .oosasd-evidence-grid figure { padding: 1.5mm; }
+    .oosasd-evidence-grid figure img { height: 53mm; }
+    .oosasd-evidence-grid figcaption { margin-top: 1mm; font-size: 9.2pt; }
+    .compact-project .project-tagline { margin: 4mm 0; font-size: 10.7pt; }
+    .compact-project .chips { margin-bottom: 4mm; }
+    .compact-project .detail-card { padding: 3mm; }
+    .compact-project .detail-card li { margin-bottom: 1.2mm; }
+    .compact-project .issue-list { gap: 2.4mm; }
+    .compact-project .diagram-panel { margin: 4mm 0; }
+    .compact-project .architecture-diagram--compact { max-height: 57mm; }
+    .knowva-detail .detail-grid { gap: 3mm; }
+    .knowva-detail .detail-card { padding: 2.6mm; }
+    .knowva-detail .detail-card li { margin-bottom: 0.8mm; line-height: 1.35; }
+    .knowva-detail .issue-list { gap: 2mm; }
+    .knowva-detail .issue { grid-template-columns: 20mm 1fr; padding: 2.4mm; }
+    .knowva-detail .issue p { margin-bottom: 0.6mm; font-size: 10.6pt; line-height: 1.34; }
+    .knowva-detail .image-grid { gap: 3mm; margin-top: 3mm; }
+    .knowva-detail figure { padding: 1mm; }
+    .knowva-detail figure img { height: auto; }
+    .knowva-detail figcaption { margin-top: 1mm; font-size: 9.4pt; }
+
+    .self-introduction { margin-top: 0; }
+    .self-introduction > h2 { padding-bottom: 2mm; border-bottom: 3px solid var(--blue); color: var(--blue); font-size: 19pt; }
+    .self-introduction article { margin-top: 3.4mm; padding: 3mm 3.5mm; border-top: 3px solid var(--blue); background: var(--card); break-inside: auto; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+    .self-introduction article h3 { margin-bottom: 1mm; }
+    .self-introduction .meta { margin-bottom: 3mm; }
+    .placeholder { padding: 0 1mm; border-bottom: 1px dashed var(--muted); color: var(--blue); font-weight: 700; white-space: nowrap; }
+    .placeholder-group { white-space: nowrap; }
+    .term-nowrap { white-space: nowrap; }
+
+    @media screen and (max-width: 700px) {
+      .resume { padding: 6mm 4mm; }
+      .project-head, .project-row, .credential-grid, .decision-grid, .detail-grid, .image-grid, .metric-bar { display: block; }
+      .cover-header { grid-template-columns: minmax(0, 1fr) 25mm; column-gap: 4mm; row-gap: 2.4mm; align-items: start; }
+      .contact { flex-wrap: wrap; gap: 1.2mm 2.4mm; margin: 0; text-align: left; }
+      .project-links { margin-top: 3mm; text-align: left; }
+      .portfolio-separator { grid-template-columns: 1fr; gap: 1mm; }
+      .credential-card, .project-row, .decision, .detail-card, .issue, figure { margin-bottom: 3mm; }
+      .outcome { margin-top: 3mm; padding: 3mm 0 0; border-top: 1px solid var(--line); border-left: 0; }
+      .metric-bar > div { border-right: 0; border-bottom: 1px solid var(--line); }
+      .architecture-diagram { height: auto; min-height: 44mm; }
+      .diagram-panel { overflow-x: auto; }
+      .diagram-panel::after { display: block; margin-top: 2mm; color: var(--muted); content: "좌우로 밀어 전체 구조 보기"; font-size: 9pt; text-align: right; }
+      .architecture-diagram { min-width: 700px; }
+    }
+
+    @media print {
+      .resume { max-width: none; padding: 0; }
+      body { font-size: 10.5pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      a { text-decoration: none; }
+      .intro-summary { margin: 3mm 0 4mm; padding: 2.5mm 3.5mm; }
+      .cover-header { row-gap: 1.5mm; }
+      .contact { font-size: 9.2pt; }
+      .intro-summary li { font-size: 9.5pt; line-height: 1.32; }
+      section { margin-top: 4mm; }
+      h2 { margin-bottom: 2mm; }
+      .project-row { margin-top: 1.4mm; padding: 1mm 2.6mm; }
+      .meta { margin-bottom: 1mm; }
+      .resume > section[aria-labelledby="project-summary-heading"] { margin-top: 7mm; }
+      .resume > section[aria-labelledby="credential-heading"] { margin-top: 9mm; padding-top: 0; break-before: auto; }
+      .credential-card { padding: 1.8mm 2.4mm; }
+      .project-page, .self-introduction { break-before: page; }
+      .project-page { margin-top: 0; padding-top: 4mm; }
+      .project-page.project-continuation { margin-top: 0; }
+      .project-page.compact-project { margin-top: 0; }
+      .portfolio-separator { margin-bottom: 4mm; padding: 2.5mm 0; }
+      .portfolio-separator strong { font-size: 13pt; }
+    }
+  </style>
+</head>
+<body>
+  <main class="resume">
+    <header class="cover-header">
+      <div class="cover-main">
+        <h1><span class="name-ko">이현겸</span><span class="name-en">Lee Hyeon Gyeom · 2003년생</span></h1>
+        <p class="role">Java/Spring 백엔드 개발자</p>
+      </div>
+      <img class="profile-photo" src="../../assets/이현겸 큰파일.jpg" alt="이현겸 증명사진">
+      <ul class="contact" aria-label="연락처">
+        <li>경기도 광주</li>
+        <li>010-9963-7776</li>
+        <li><a href="mailto:hg102938363736@gmail.com">hg102938363736@gmail.com</a></li>
+        <li><a href="https://github.com/hyunkyumlee">github.com/hyunkyumlee</a></li>
+      </ul>
+    </header>
+
+    <section class="intro-summary" aria-label="개발자 소개">
+      <ul>
+        <li>Java/Spring Boot와 MySQL 기반 <span class="nowrap">웹 서비스 설계·개발 경험</span></li>
+        <li>OpenAI API 연동 및 Docker·AWS·<span class="nowrap">GitHub Actions</span> 기반 <span class="nowrap">배포 환경 구축 경험</span></li>
+        <li>프로젝트 팀장으로 개발 기준 수립, <span class="nowrap">PR 리뷰·병합 관리</span> 및 일정·산출물 조율 경험</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="project-summary-heading">
+      <h2 id="project-summary-heading">프로젝트</h2>
+      <p class="portfolio-intro">주요 프로젝트별 담당 기능, 기술적 문제 해결, 구현 결과를 정리했습니다.</p>
+      <article class="project-row featured-project">
+        <div><p class="project-badge">대표 백엔드 프로젝트</p><h3>Knowva · E 학습터 플랫폼</h3><p class="meta project-meta"><span><b>기관</b>에이콘아카데미</span><span><b>인원</b>7명</span><span><b>역할</b>백엔드 개발 · 팀장(PM)</span><span><b>기간</b>2026.06–07</span></p><p class="tech">Java 17 · Spring Boot · MyBatis · MySQL<br><span class="nowrap">OpenAI API · GitHub Actions · Docker · AWS</span></p></div>
+        <div class="outcome"><p><span class="nowrap">AI 코딩테스트·분석 기능</span> 개발</p><p><span class="nowrap">OIDC CI/CD 기반 자동 배포</span><br><span class="nowrap">팀 PR 197건 리뷰·병합 관리</span></p></div>
+      </article>
+      <article class="project-row">
+        <div><h3>StudyLog · 학습 기록 블로그 플랫폼</h3><p class="meta project-meta"><span><b>기관</b>에이콘아카데미</span><span><b>인원</b>5명</span><span><b>역할</b>백엔드 개발</span><span><b>기간</b>2026.05</span></p><p class="tech">Java 17 · Servlet/JSP · JDBC · Oracle 19c · Vanilla JS</p></div>
+        <div class="outcome"><p>계층형 댓글·좋아요/싫어요 처리</p><p>신고 승인 시 데이터 불일치 방지</p></div>
+      </article>
+      <article class="project-row">
+        <div><h3>Managym · 운동 코칭 관리 앱</h3><p class="meta project-meta"><span><b>기관</b>부천대학교</span><span><b>인원</b>3명</span><span><b>역할</b>개발 · 팀장(PM)</span><span><b>기간</b>2024.12–2025.11</span></p><p class="tech">Flutter · Firebase Auth/Firestore/Storage · Agora RTC<br><span class="nowrap">KakaoPay Test API</span></p></div>
+        <div class="outcome"><p>Firebase 기반 회원·채팅 상태 관리</p><p>카카오페이 테스트 결제 흐름 구현</p></div>
+      </article>
+      <article class="project-row">
+        <div><h3>엘리베이터형 자판기 시스템 설계</h3><p class="meta project-meta"><span><b>기관</b>부천대학교</span><span><b>인원</b>5명</span><span><b>역할</b>분석 문서 리딩 · RTM 관리(PM)</span><span><b>기간</b>2025.03–06</span></p><p class="tech">요구사항 분석 · UML · SRS · AM · SDD · RTM</p></div>
+        <div class="outcome"><p>요구사항 → 설계 → 검증 추적</p><p><span class="nowrap">RTM 8차 개정 관리</span> · A+</p></div>
+      </article>
+    </section>
+
+    <section aria-labelledby="credential-heading">
+      <h2 id="credential-heading">학력 · 교육 · 자격 · 수상</h2>
+      <div class="credential-grid">
+        <article class="credential-card"><h3>학력</h3><div class="credential-entry"><strong>부천대학교</strong><span>컴퓨터소프트웨어과 · 2026.02 졸업</span></div></article>
+        <article class="credential-card"><h3>교육</h3><div class="credential-entry"><strong>에이콘아카데미</strong><span>자바 백엔드<br>개발자 양성 과정<br>2026.01.22~2026.07.28<br>960h 이수</span></div></article>
+        <article class="credential-card"><h3>자격</h3><div class="credential-entry"><strong>정보처리산업기사</strong><span>필기 합격</span></div><div class="credential-entry"><strong>자동차운전면허<br>1종 보통</strong><span>보유</span></div></article>
+        <article class="credential-card"><h3>수상</h3><div class="credential-entry"><strong>에이콘아카데미 최우수상</strong><span>최종 프로젝트</span></div><div class="credential-entry"><strong>졸업작품 최우수상</strong><span>졸업작품</span></div></article>
+      </div>
+    </section>
+
+    <section class="project-page" aria-labelledby="knowva-design-heading">
+      <div class="portfolio-separator" aria-label="포트폴리오 섹션 시작">
+        <span>PORTFOLIO</span>
+        <div><strong>포트폴리오</strong><p>프로젝트별 담당 기능, 기술적 문제 해결, 구현 결과</p></div>
+      </div>
+      <div class="project-head">
+        <div><p class="project-badge">대표 백엔드 프로젝트</p><h2 id="knowva-design-heading">Knowva · E 학습터 플랫폼</h2><p class="meta project-meta"><span><b>기관</b>에이콘아카데미</span><span><b>인원</b>7명</span><span><b>역할</b>백엔드 개발 · 팀장(PM)</span><span><b>기간</b>2026.06–07</span></p></div>
+        <ul class="project-links">
+          <li><a class="project-link" href="https://github.com/hyunkyumlee/Acorn-E-Learning"><svg class="link-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="6" cy="6" r="2.4"/><circle cx="18" cy="18" r="2.4"/><circle cx="18" cy="6" r="2.4"/><path d="M8.4 6h7.2M6 8.4V15a3 3 0 0 0 3 3h6.6"/></svg><span>GitHub Repository</span></a></li>
+          <li><a class="project-link" href="https://youtu.be/8a7laRKY914?si=134anzSLgy6cLvIH"><svg class="link-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3z"/></svg><span>시연 영상</span></a></li>
+          <li><a class="project-link" href="https://app.notion.com/p/E-Knowva-37b04ef58e2a803287a3e65d4ec452b9"><svg class="link-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h5M9 12h6M9 16h6"/></svg><span>노션 산출물</span></a></li>
+        </ul>
+      </div>
+      <p class="project-tagline">Spring Boot·MyBatis·MySQL 기반 <span class="nowrap">AI 코딩테스트·분석 기능</span>과 <span class="nowrap">AWS CI/CD 배포</span>를 구현한 웹 서비스</p>
+      <ul class="chips" aria-label="Knowva 사용 기술"><li>Java 17</li><li>Spring Boot</li><li>MyBatis</li><li>MySQL</li><li>Spring MVC</li><li>Thymeleaf</li><li>OpenAI API</li><li>GitHub Actions</li><li>Docker</li><li>AWS EC2/RDS/S3</li><li>ECR</li><li>SSM</li></ul>
+
+      <h3 class="section-title">핵심 구현과 해결한 문제</h3>
+      <div class="decision-grid">
+        <article class="decision"><h4>AI 정답 데이터 노출 방지</h4><p>문제 생성 응답의 정답 로직은 서버에만 보관하고, 학습자와 분석 기능에는 TODO starter code만 전달하도록 분리했습니다.</p></article>
+        <article class="decision"><h4>분석 요청 중복 방지</h4><p>사용자·시험 기준 분석 결과 잠금과 중복 저장 방지로 이미 생성된 분석은 재사용하고, 실패한 요청만 재시도하도록 구현했습니다.</p></article>
+        <article class="decision"><h4>OIDC 기반 배포 보안</h4><p>OIDC 단기 권한으로 <span class="nowrap">Docker image</span>를 ECR에 저장하고, SSM으로 EC2에 배포 후 정상 응답을 확인했습니다.</p></article>
+      </div>
+      <div class="diagram-panel" aria-label="Knowva 운영과 배포 아키텍처">
+        <h3>운영·배포 아키텍처</h3>
+        <svg class="architecture-diagram" viewBox="0 0 900 292" role="img" aria-labelledby="knowva-diagram-title">
+          <title id="knowva-diagram-title">브라우저 요청 경로와 GitHub Actions 기반 배포 경로</title>
+          <defs><marker id="knowva-arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#6fa9d0"/></marker><marker id="knowva-deploy-arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#7aad58"/></marker></defs>
+          <text class="lane-label" x="36" y="24">RUNTIME REQUEST</text>
+          <rect class="node-soft" x="40" y="44" width="130" height="62" rx="8"/>
+          <text class="node-title" x="105" y="70" text-anchor="middle">Browser</text><text class="node-copy" x="105" y="91" text-anchor="middle">Route 53</text>
+          <rect class="node" x="235" y="44" width="130" height="62" rx="8"/>
+          <text class="node-title" x="300" y="70" text-anchor="middle">ALB</text><text class="node-copy" x="300" y="91" text-anchor="middle">Target Group</text>
+          <rect class="node-core" x="430" y="35" width="155" height="80" rx="9"/>
+          <text class="node-title-light" x="507" y="67" text-anchor="middle">Spring Boot</text><text class="node-copy-light" x="507" y="90" text-anchor="middle">EC2 · Docker</text>
+          <path class="connector" d="M170 75 H235" marker-end="url(#knowva-arrow)"/><path class="connector" d="M365 75 H430" marker-end="url(#knowva-arrow)"/>
+          <rect class="node-green" x="670" y="30" width="170" height="48" rx="8"/><text class="node-title" x="755" y="59" text-anchor="middle">MySQL RDS</text>
+          <rect class="node-soft" x="670" y="94" width="170" height="48" rx="8"/><text class="node-title" x="755" y="123" text-anchor="middle">private S3</text>
+          <rect class="node-orange" x="670" y="158" width="170" height="48" rx="8"/><text class="node-title" x="755" y="187" text-anchor="middle">OpenAI API</text>
+          <path class="connector" d="M585 62 H650 Q660 62 670 54" marker-end="url(#knowva-arrow)"/><path class="connector" d="M585 75 H635 Q650 75 670 118" marker-end="url(#knowva-arrow)"/><path class="connector-muted" d="M585 89 H625 Q650 89 670 182" marker-end="url(#knowva-arrow)"/>
+          <text class="lane-label" x="36" y="225">DEPLOYMENT PIPELINE</text>
+          <rect class="node" x="40" y="238" width="128" height="38" rx="8"/><text class="node-title" x="104" y="262" text-anchor="middle">GitHub Actions</text>
+          <rect class="node-soft" x="220" y="238" width="112" height="38" rx="8"/><text class="node-title" x="276" y="262" text-anchor="middle">OIDC / IAM</text>
+          <rect class="node-green" x="384" y="238" width="96" height="38" rx="8"/><text class="node-title" x="432" y="262" text-anchor="middle">ECR</text>
+          <rect class="node-soft" x="532" y="238" width="96" height="38" rx="8"/><text class="node-title" x="580" y="262" text-anchor="middle">SSM</text>
+          <rect class="node-core" x="680" y="226" width="160" height="54" rx="9"/><text class="node-title-light" x="760" y="251" text-anchor="middle">EC2 Docker</text><text class="node-copy-light" x="760" y="270" text-anchor="middle">정상 응답 확인</text>
+          <path class="connector-green" d="M168 257 H220" marker-end="url(#knowva-deploy-arrow)"/><path class="connector-green" d="M332 257 H384" marker-end="url(#knowva-deploy-arrow)"/><path class="connector-green" d="M480 257 H532" marker-end="url(#knowva-deploy-arrow)"/><path class="connector-green" d="M628 257 H680" marker-end="url(#knowva-deploy-arrow)"/>
+          <path class="connector-green" d="M840 253 H865 V218 H610 V115 H585" marker-end="url(#knowva-deploy-arrow)"/><text class="connector-label" x="618" y="212">release</text>
+        </svg>
+      </div>
+      <div class="metric-bar" aria-label="Knowva 협업 성과">
+        <div class="metric-title">협업</div>
+        <div><strong>197건</strong>팀 전체 PR 리뷰·병합 관리</div>
+        <div><strong>7명</strong>팀 프로젝트 리딩</div>
+        <div><strong>최우수상</strong>에이콘아카데미 최종 프로젝트</div>
+      </div>
+    </section>
+
+    <section class="project-page project-continuation knowva-detail" aria-labelledby="knowva-implementation-heading">
+      <h3 id="knowva-implementation-heading" class="section-title">담당 기능</h3>
+      <div class="detail-grid">
+        <article class="detail-card"><h4>AI 코딩테스트</h4><ul><li>OpenAI API 기반 문제·테스트케이스 생성</li><li>코드 실행·제출·채점 결과를 분석 결과와 연결</li></ul></article>
+        <article class="detail-card"><h4>AI 결과 분석</h4><ul><li>시험 결과·풀이 이력 기반 분석 요청</li><li>분석 결과 잠금과 중복 저장 방지로 중복 생성 차단</li></ul></article>
+        <article class="detail-card"><h4>배포·파일 접근</h4><ul><li><span class="nowrap">GitHub Actions</span>·OIDC 기반 CI/CD</li><li>private S3 권한 확인과 EC2 Docker <span class="nowrap">배포·정상 응답 확인</span></li></ul></article>
+        <article class="detail-card"><h4>협업 운영</h4><ul><li>공통 response·error·validation 기준 수립</li><li>팀 전체 PR 197건 리뷰·병합 관리와 일정 조율</li></ul></article>
+      </div>
+      <h3 class="section-title">문제 해결 사례</h3>
+      <div class="issue-list">
+        <article class="issue"><strong>정답 데이터 노출 방지</strong><div><p>AI 원본 응답의 정답 로직을 시험·분석 화면에 그대로 전달할 수 없었습니다.</p><p><span class="label">해결</span> 원본은 서버에 보관하고, 학습자·분석 AI에는 TODO starter code만 전달했습니다.</p></div></article>
+        <article class="issue"><strong>분석 요청 중복 방지</strong><div><p>동일 시험 결과의 반복 요청은 외부 API 호출과 분석 결과를 중복 생성할 수 있었습니다.</p><p><span class="label">해결</span> 분석 결과 잠금과 중복 저장 방지로 완료된 분석은 재사용하고 실패 요청만 재시도했습니다.</p></div></article>
+        <article class="issue"><strong>배포 자격 증명 보호</strong><div><p>장기 AWS access key를 CI에 저장하지 않고 배포 권한을 관리해야 했습니다.</p><p><span class="label">해결</span> OIDC IAM Role의 단기 권한으로 ECR·SSM·EC2 배포를 수행했습니다.</p></div></article>
+      </div>
+      <div class="image-grid" aria-label="Knowva 대표 화면">
+        <figure><img src="../../assets/knowva-coding-test.png" alt="Knowva AI 코딩테스트 코드 작성 화면"><figcaption>AI 코딩테스트 코드 작성</figcaption></figure>
+        <figure><img src="../../assets/knowva-coding-analysis.png" alt="Knowva 코딩테스트 분석 화면"><figcaption>코딩테스트 분석 report</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="project-page studylog-page" aria-labelledby="studylog-heading">
+      <div class="project-head">
+        <div><h2 id="studylog-heading">StudyLog · 학습 기록 블로그 플랫폼</h2><p class="meta project-meta"><span><b>기관</b>에이콘아카데미</span><span><b>인원</b>5명</span><span><b>역할</b>백엔드 개발</span><span><b>기간</b>2026.05</span></p></div>
+        <ul class="project-links"><li><a class="project-link" href="https://github.com/SEUIL/acorncampus_studyLog"><svg class="link-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="6" cy="6" r="2.4"/><circle cx="18" cy="18" r="2.4"/><circle cx="18" cy="6" r="2.4"/><path d="M8.4 6h7.2M6 8.4V15a3 3 0 0 0 3 3h6.6"/></svg><span>GitHub Repository</span></a></li></ul>
+      </div>
+      <p class="project-tagline">Servlet/JSP·JDBC·Oracle 기반 학습 기록 서비스에서 댓글·반응·신고 API와 관리자 승인 transaction을 구현</p>
+      <ul class="chips" aria-label="StudyLog 사용 기술"><li>Java 17</li><li>Servlet/JSP</li><li>JDBC</li><li>Oracle 19c</li><li>Maven</li><li>Vanilla JS</li><li>Session 인증</li></ul>
+      <h3 class="section-title">핵심 구현과 해결한 문제</h3>
+      <div class="decision-grid">
+        <article class="decision"><h4>계층형 댓글 조립</h4><p>flat 댓글을 <code>commentId</code> Map으로 인덱싱해 부모·자식 트리로 조립하고, 대댓글 CRUD와 AJAX JSON 응답을 구현했습니다.</p></article>
+        <article class="decision"><h4>좋아요·싫어요 상태 처리</h4><p>무반응 등록·같은 반응 취소·반대 반응 전환을 분기해 게시글·댓글별 count와 내 반응 상태를 함께 반환했습니다.</p></article>
+        <article class="decision"><h4>신고 승인 일관성</h4><p>콘텐츠 soft delete와 신고 상태 변경을 transaction으로 묶어, 실패 시 rollback 처리했습니다.</p></article>
+      </div>
+      <div class="diagram-panel" aria-label="StudyLog 요청 처리와 댓글 신고 도메인 구조도">
+        <h3>요청 처리·도메인 구조</h3>
+        <svg class="architecture-diagram architecture-diagram--compact" viewBox="0 0 900 248" role="img" aria-labelledby="studylog-diagram-title">
+          <title id="studylog-diagram-title">JSP와 AJAX 요청이 Controller, Service, DAO를 거쳐 Oracle에 연결되는 구조</title>
+          <defs><marker id="studylog-arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#6fa9d0"/></marker></defs>
+          <text class="lane-label" x="35" y="26">REQUEST FLOW</text>
+          <rect class="node-soft" x="38" y="65" width="132" height="64" rx="8"/><text class="node-title" x="104" y="92" text-anchor="middle">JSP · AJAX</text><text class="node-copy" x="104" y="113" text-anchor="middle">JSON request</text>
+          <rect class="node" x="230" y="65" width="145" height="64" rx="8"/><text class="node-title" x="302" y="92" text-anchor="middle">Servlet</text><text class="node-copy" x="302" y="113" text-anchor="middle">Controller</text>
+          <rect class="node-core" x="435" y="57" width="150" height="80" rx="9"/><text class="node-title-light" x="510" y="88" text-anchor="middle">Service</text><text class="node-copy-light" x="510" y="111" text-anchor="middle">state · business rule</text>
+          <path class="connector" d="M170 97 H230" marker-end="url(#studylog-arrow)"/><path class="connector" d="M375 97 H435" marker-end="url(#studylog-arrow)"/>
+          <text class="lane-label" x="35" y="166">DOMAIN RESPONSIBILITY</text>
+          <rect class="node-soft" x="220" y="182" width="132" height="43" rx="7"/><text class="node-title" x="286" y="209" text-anchor="middle">댓글 트리 · Map</text>
+          <rect class="node-soft" x="385" y="182" width="132" height="43" rx="7"/><text class="node-title" x="451" y="209" text-anchor="middle">좋아요·싫어요 처리</text>
+          <rect class="node-red" x="550" y="182" width="132" height="43" rx="7"/><text class="node-title" x="616" y="209" text-anchor="middle">신고 transaction</text>
+          <rect class="node" x="670" y="65" width="95" height="64" rx="8"/><text class="node-title" x="717" y="92" text-anchor="middle">DAO</text><text class="node-copy" x="717" y="113" text-anchor="middle">JDBC</text>
+          <rect class="node-green" x="805" y="65" width="70" height="64" rx="8"/><text class="node-title" x="840" y="92" text-anchor="middle">Oracle</text><text class="node-copy" x="840" y="113" text-anchor="middle">19c</text>
+          <path class="connector" d="M585 97 H670" marker-end="url(#studylog-arrow)"/><path class="connector" d="M765 97 H805" marker-end="url(#studylog-arrow)"/>
+          <path class="connector-muted" d="M510 137 V162 H286 V182" marker-end="url(#studylog-arrow)"/><path class="connector-muted" d="M510 137 V182 H451" marker-end="url(#studylog-arrow)"/><path class="connector-muted" d="M510 137 V162 H616 V182" marker-end="url(#studylog-arrow)"/>
+        </svg>
+      </div>
+      <div class="metric-bar" aria-label="StudyLog 백엔드 구현 요약">
+        <div class="metric-title">BACKEND</div>
+        <div><strong>JDBC</strong>명시적 transaction·rollback</div>
+        <div><strong>AJAX</strong>댓글·반응 비동기 처리</div>
+        <div><strong>5명</strong>팀 프로젝트 백엔드 개발</div>
+      </div>
+    </section>
+
+    <section class="project-page project-continuation studylog-detail" aria-labelledby="studylog-implementation-heading">
+      <h3 id="studylog-implementation-heading" class="section-title">담당 기능</h3>
+      <div class="detail-grid">
+        <article class="detail-card"><h4>계층형 댓글</h4><ul><li>flat 댓글을 <code>commentId</code> Map으로 인덱싱해 부모·자식 트리로 조립</li><li>대댓글 CRUD와 AJAX JSON 응답 구현</li></ul></article>
+        <article class="detail-card"><h4>좋아요·싫어요 상태 처리</h4><ul><li>무반응 등록, 같은 반응 취소, 반대 반응 전환 로직 구현</li><li>게시글·댓글별 count와 내 반응 상태를 함께 반환</li></ul></article>
+        <article class="detail-card"><h4>신고 API</h4><ul><li><code>reporterId</code>·대상 유형·대상 ID 조합으로 중복 신고 방지</li><li>신고 접수와 관리자 처리 상태를 분리해 관리</li></ul></article>
+        <article class="detail-card"><h4>신고 승인 transaction</h4><ul><li>콘텐츠 soft delete와 신고 상태 변경을 transaction으로 묶어 처리</li><li>실패 시 rollback해 데이터 중간 상태를 방지</li></ul></article>
+      </div>
+      <h3 class="section-title">문제 해결 사례</h3>
+      <div class="issue-list">
+        <article class="issue"><strong>계층형 댓글 조립</strong><div><p>DB에서 조회한 flat 댓글 목록을 화면 계층으로 다시 조립해야 했습니다.</p><p><span class="label">해결</span> <code>commentId</code> Map으로 댓글을 먼저 인덱싱한 뒤, 부모 ID를 기준으로 자식 목록에 연결했습니다.</p></div></article>
+        <article class="issue"><strong>신고 승인 데이터 일관성</strong><div><p>관리자 승인 중 콘텐츠 삭제와 신고 상태 변경 중 하나만 반영되면 데이터가 불일치할 수 있었습니다.</p><p><span class="label">해결</span> 두 작업을 transaction으로 실행하고 예외 시 rollback해 데이터가 중간 상태로 남지 않게 했습니다.</p></div></article>
+      </div>
+      <div class="image-grid" aria-label="StudyLog 대표 화면">
+        <figure><img src="../../assets/studylog-comments.png" alt="StudyLog 계층형 댓글 화면"><figcaption>계층형 댓글·대댓글 처리</figcaption></figure>
+        <figure><img src="../../assets/studylog-report.png" alt="StudyLog 신고 관리 화면"><figcaption>신고 접수·관리자 처리</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="project-page compact-project managym-page" aria-labelledby="managym-heading">
+      <div class="project-head">
+        <div><h2 id="managym-heading">Managym · 운동 코칭 관리 앱</h2><p class="meta project-meta"><span><b>기관</b>부천대학교</span><span><b>인원</b>3명</span><span><b>역할</b>개발 · 팀장(PM)</span><span><b>기간</b>2024.12–2025.11</span></p></div>
+        <ul class="project-links">
+          <li><a class="project-link" href="https://github.com/hyunkyumlee/managym"><svg class="link-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="6" cy="6" r="2.4"/><circle cx="18" cy="18" r="2.4"/><circle cx="18" cy="6" r="2.4"/><path d="M8.4 6h7.2M6 8.4V15a3 3 0 0 0 3 3h6.6"/></svg><span>GitHub Repository</span></a></li>
+          <li><a class="project-link" href="https://github.com/hyunkyumlee/3rd_pj"><svg class="link-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h5M9 12h6M9 16h6"/></svg><span>문서·발표자료</span></a></li>
+          <li><a class="project-link" href="https://youtu.be/eezuH4wDfOA?si=Q7UIiWDhBXQISogn"><svg class="link-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3z"/></svg><span>발표 영상</span></a></li>
+        </ul>
+      </div>
+      <p class="project-tagline">Flutter·Firebase 기반 역할별 코칭 관리, 실시간 채팅·영상통화, 카카오페이 테스트 결제 흐름을 구현한 앱</p>
+      <ul class="chips" aria-label="Managym 사용 기술"><li>Flutter</li><li>Firebase Auth</li><li>Firestore</li><li>Storage</li><li>Agora RTC</li><li>KakaoPay Test API</li><li>WebView</li></ul>
+      <h3 class="section-title">핵심 구현</h3>
+      <div class="decision-grid">
+        <article class="decision"><h4>역할별 서비스 진입</h4><p><code>users/{uid}.role</code>로 <span class="nowrap">회원·트레이너·점주</span>를 구분하고, 가입 후 <span class="nowrap">역할별 container</span>로 분기했습니다.</p></article>
+        <article class="decision"><h4>실시간 채팅·영상통화</h4><p>채팅방 ID와 Firestore 메시지 stream·Storage 미디어를 구현하고, <span class="nowrap">Agora room 상태 연동</span>을 추가했습니다.</p></article>
+        <article class="decision"><h4>카카오페이 테스트 결제</h4><p>테스트 환경에서 <span class="nowrap">ready·approve API</span>를 호출하고, WebView 결제 결과를 처리해 Firestore에 상태를 저장했습니다.</p></article>
+      </div>
+      <div class="diagram-panel" aria-label="Managym 서비스 구조도">
+        <h3>서비스 구조도</h3>
+        <svg class="architecture-diagram architecture-diagram--compact" viewBox="0 0 900 248" role="img" aria-labelledby="managym-diagram-title">
+          <title id="managym-diagram-title">역할별 Flutter 앱이 Firebase 인증, Firestore, Storage와 Agora RTC, KakaoPay를 연결하는 서비스 구조</title>
+          <defs><marker id="managym-arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#6fa9d0"/></marker></defs>
+          <text class="lane-label" x="34" y="24">CLIENT</text>
+          <rect class="node-soft" x="34" y="76" width="155" height="70" rx="8"/>
+          <text class="node-title" x="111" y="105" text-anchor="middle">역할별 사용자</text><text class="node-copy" x="111" y="127" text-anchor="middle">회원 · 트레이너 · 점주</text>
+          <rect class="node-core" x="260" y="63" width="165" height="96" rx="9"/>
+          <text class="node-title-light" x="342" y="101" text-anchor="middle">Flutter App</text><text class="node-copy-light" x="342" y="124" text-anchor="middle">role 기반 container</text><text class="node-copy-light" x="342" y="143" text-anchor="middle">채팅 · 코칭 · 결제</text>
+          <path class="connector" d="M189 111 H260" marker-end="url(#managym-arrow)"/>
+
+          <text class="lane-label" x="486" y="24">FIREBASE PLATFORM</text>
+          <rect class="node-green" x="490" y="36" width="160" height="43" rx="8"/>
+          <text class="node-title" x="570" y="63" text-anchor="middle">Firebase Auth</text>
+          <rect class="node-green" x="490" y="100" width="160" height="62" rx="8"/>
+          <text class="node-title" x="570" y="127" text-anchor="middle">Cloud Firestore</text><text class="node-copy" x="570" y="148" text-anchor="middle">users · chats · sessions</text>
+          <rect class="node-soft" x="490" y="183" width="160" height="43" rx="8"/>
+          <text class="node-title" x="570" y="210" text-anchor="middle">Firebase Storage</text>
+          <path class="connector" d="M425 89 H490" marker-end="url(#managym-arrow)"/>
+          <path class="connector" d="M425 111 H490" marker-end="url(#managym-arrow)"/>
+          <path class="connector" d="M425 135 H470 Q480 135 490 204" marker-end="url(#managym-arrow)"/>
+
+          <text class="lane-label" x="725" y="24">EXTERNAL SERVICE</text>
+          <rect class="node-orange" x="730" y="64" width="140" height="48" rx="8"/>
+          <text class="node-title" x="800" y="93" text-anchor="middle">Agora RTC</text>
+          <rect class="node-orange" x="710" y="148" width="160" height="52" rx="8"/>
+          <text class="node-title" x="790" y="171" text-anchor="middle">KakaoPay</text><text class="node-copy" x="790" y="190" text-anchor="middle">WebView payment</text>
+          <path class="connector-muted" d="M425 78 C520 12 650 16 730 83" marker-end="url(#managym-arrow)"/>
+          <path class="connector-muted" d="M425 150 C450 236 635 242 710 174" marker-end="url(#managym-arrow)"/>
+        </svg>
+      </div>
+      <h3 class="section-title">대표 화면·기능도</h3>
+      <div class="image-grid managym-screens" aria-label="Managym 대표 화면과 기능도">
+        <figure><img src="../../assets/managym-owner-home.png" alt="Managym 점주 홈 실제 앱 화면"><figcaption>점주 홈 실제 앱 화면</figcaption></figure>
+        <figure><img src="../../assets/managym-feature-tree.png" alt="Managym 주요 기능 구성도"><figcaption>주요 기능 구성도</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="project-page compact-project" aria-labelledby="oosasd-heading">
+      <div class="project-head">
+        <div><h2 id="oosasd-heading">엘리베이터형 자판기 시스템 설계</h2><p class="meta project-meta"><span><b>기관</b>부천대학교</span><span><b>인원</b>5명</span><span><b>역할</b>SRS~AM 팀장 · RTM 담당(PM)</span><span><b>기간</b>2025.03–06</span></p></div>
+        <ul class="project-links"><li><a class="project-link" href="https://github.com/hyunkyumlee/OOSASD"><svg class="link-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="6" cy="6" r="2.4"/><circle cx="18" cy="18" r="2.4"/><circle cx="18" cy="6" r="2.4"/><path d="M8.4 6h7.2M6 8.4V15a3 3 0 0 0 3 3h6.6"/></svg><span>GitHub Repository</span></a></li></ul>
+      </div>
+      <div class="diagram-panel" aria-label="OOSASD 요구사항부터 검증까지의 산출물 추적 구조도">
+        <h3>요구사항·설계·검증 추적</h3>
+        <svg class="architecture-diagram architecture-diagram--compact" viewBox="0 0 900 248" role="img" aria-labelledby="oosasd-diagram-title">
+          <title id="oosasd-diagram-title">비즈니스 모델과 요구사항을 use case와 UML 산출물에 연결하고 RTM으로 검증하는 흐름</title>
+          <defs><marker id="oosasd-arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#6fa9d0"/></marker><marker id="oosasd-check" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#7aad58"/></marker></defs>
+          <text class="lane-label" x="35" y="26">REQUIREMENT TRACE</text>
+          <rect class="node-soft" x="38" y="56" width="150" height="66" rx="8"/><text class="node-title" x="113" y="84" text-anchor="middle">BM · RM · SRD</text><text class="node-copy" x="113" y="106" text-anchor="middle">BMD-01 ~ 13</text>
+          <rect class="node" x="255" y="56" width="150" height="66" rx="8"/><text class="node-title" x="330" y="84" text-anchor="middle">SRS</text><text class="node-copy" x="330" y="106" text-anchor="middle">Use Case · scenario</text>
+          <rect class="node-core" x="472" y="47" width="165" height="84" rx="9"/><text class="node-title-light" x="554" y="80" text-anchor="middle">AM · SDD</text><text class="node-copy-light" x="554" y="102" text-anchor="middle">BCE · UML model</text>
+          <rect class="node-green" x="710" y="56" width="150" height="66" rx="8"/><text class="node-title" x="785" y="84" text-anchor="middle">RTM</text><text class="node-copy" x="785" y="106" text-anchor="middle">검증·변경 추적</text>
+          <path class="connector" d="M188 89 H255" marker-end="url(#oosasd-arrow)"/><path class="connector" d="M405 89 H472" marker-end="url(#oosasd-arrow)"/><path class="connector" d="M637 89 H710" marker-end="url(#oosasd-arrow)"/>
+          <text class="lane-label" x="35" y="166">MODEL EVIDENCE</text>
+          <rect class="node" x="115" y="181" width="145" height="43" rx="7"/><text class="node-title" x="187" y="208" text-anchor="middle">정상·예외 흐름</text>
+          <rect class="node-soft" x="335" y="181" width="145" height="43" rx="7"/><text class="node-title" x="407" y="208" text-anchor="middle">BCE · 클래스</text>
+          <rect class="node-soft" x="555" y="181" width="145" height="43" rx="7"/><text class="node-title" x="627" y="208" text-anchor="middle">시퀀스 · 상태</text>
+          <rect class="node-green" x="760" y="181" width="102" height="43" rx="7"/><text class="node-title" x="811" y="208" text-anchor="middle">검증 항목</text>
+          <path class="connector-muted" d="M330 122 V155 H187 V181" marker-end="url(#oosasd-arrow)"/><path class="connector-muted" d="M554 131 V181 H407" marker-end="url(#oosasd-arrow)"/><path class="connector-muted" d="M554 131 V155 H627 V181" marker-end="url(#oosasd-arrow)"/><path class="connector-green" d="M700 202 H760" marker-end="url(#oosasd-check)"/>
+          <path class="connector-green" d="M811 181 V145 Q811 134 785 122" marker-end="url(#oosasd-check)"/>
+        </svg>
+      </div>
+      <ul class="chips" aria-label="OOSASD 사용 도구와 산출물"><li>UML</li><li>Draw.io</li><li>SRS</li><li>AM</li><li>SDD</li><li>RTM</li></ul>
+      <h3 class="section-title">기술 산출물</h3>
+      <div class="detail-grid">
+        <article class="detail-card"><h4>요구사항·설계 모델링</h4><ul><li>상품 선택·결제·이송·안전 배출의 정상·예외 흐름을 SRS로 명세</li><li>BCE·클래스·시퀀스·상태 다이어그램으로 설계 근거를 연결</li></ul></article>
+        <article class="detail-card"><h4>문서 리딩·RTM 관리</h4><ul><li>SRS~AM 작성·검토를 리딩하고 RTM 운영을 담당</li><li>요구사항 ID별로 SRS → AM → SDD → RTM을 순차 검증</li></ul></article>
+        <article class="detail-card"><h4>문서 일관성 개선</h4><ul><li>교수 피드백 후 전 문서를 공통 서식·식별자 체계로 재작성</li><li>문서 간 연결성을 높여 SRS·AM 3차, SDD 3차, <span class="nowrap">RTM 8차 개정 관리</span></li></ul></article>
+        <article class="detail-card"><h4>성과</h4><ul><li>요구사항부터 검증까지 추적 가능한 산출물 흐름 정렬</li><li>A+ 성적</li></ul></article>
+      </div>
+      <h3 class="section-title">분석 모델 산출물</h3>
+      <div class="image-grid oosasd-evidence-grid" aria-label="OOSASD 분석 모델 산출물">
+        <figure><img src="../../assets/oosasd-am-page-03-word-capture.png" alt="OOSASD AM 문서 목차 페이지"><figcaption>AM 문서 구조·목차</figcaption></figure>
+        <figure><img src="../../assets/oosasd-am-page-36-word-capture.png" alt="OOSASD AM 클래스 명세 페이지"><figcaption>클래스 다이어그램 명세</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="self-introduction" aria-labelledby="self-introduction-heading">
+      <h2 id="self-introduction-heading">자기소개서</h2>
+      <article>
+        <h3>지원동기 및 입사 후 포부</h3>
+        <p>Knowva에서 OpenAI API를 연결했을 때 응답 안에 학습자에게 보여 주면 안 되는 정답 코드가 포함돼 있었습니다. 원본은 서버에 저장하고, 화면에는 starter code만 전달하도록 데이터를 나눴습니다. 같은 분석이 이미 끝났다면 저장된 결과를 재사용하고, 실패한 요청만 다시 처리했습니다.</p>
+        <p>테나아이는 AI model을 호출하는 기능뿐 아니라 prompt, RAG, 평가와 배포 상태를 운영하는 LLMOps를 만들고 있습니다. 제가 Knowva에서 다뤘던 범위보다 넓지만, AI 응답을 서비스 데이터로 바꾸고 실패 이후의 상태를 관리한다는 점에서 이어지는 업무였습니다.</p>
+        <p>RAG나 LLMOps를 직접 구축한 경험은 없습니다. 입사 후에는 고객의 문서와 데이터가 어떤 권한과 검토를 거쳐 AI에 사용되는지부터 확인하겠습니다. 먼저 Java/Spring API와 DB 상태, 실패 로그를 정확히 연결하고, model과 prompt 운영 범위는 실제 기능을 맡으면서 넓혀가겠습니다.</p>
+      </article>
+
+      <article>
+        <h3>업무관련 역량</h3>
+        <p>Knowva는 Spring Boot, MyBatis와 MySQL로 구현했습니다. 분석 요청은 사용자와 시험을 기준으로 식별하고 생성 중, 완료와 실패 상태를 저장했습니다. 완료된 결과는 재사용하고 실패한 요청만 다시 처리했습니다.</p>
+        <p>OpenAI API로 코딩 문제와 테스트케이스를 생성하고, 코드 실행·제출·채점 결과를 분석 데이터와 연결했습니다. 원본 응답의 정답 코드는 서버에만 저장하고 학습자에게는 starter code만 전달해 사용자별로 노출할 데이터의 범위를 나눴습니다.</p>
+        <p>외부 API의 응답 형식이 달라지거나 요청이 실패할 수 있어 공통 error와 validation 기준을 정했습니다. StudyLog에서는 신고 승인과 콘텐츠 상태 변경을 하나의 transaction으로 묶고, 일부 SQL만 성공하면 rollback했습니다.</p>
+        <p>배포에는 GitHub Actions와 OIDC 단기 권한을 사용했습니다. Docker image를 ECR에 올리고 SSM을 통해 EC2에 배포했습니다. RDS와 private S3를 연결한 뒤 실제 요청까지 확인했고, 팀 전체 PR 197건을 리뷰·병합했습니다.</p>
+      </article>
+
+      <article>
+        <h3>성격 및 장단점</h3>
+        <p>Managym, Knowva와 엘리베이터형 자판기 시스템 설계에서 팀장 또는 PM을 맡았습니다. 팀으로 일할 때는 먼저 팀원별 담당 기능과 산출물, 완료 기준을 정합니다. API 응답 규칙이나 문서 표현처럼 여러 사람이 다르게 이해할 수 있는 요소는 회의에서 끝내지 않고 문서로 남겨 다음 작업에서도 같은 기준을 확인할 수 있게 합니다. Knowva에서도 공통 response·error·validation 기준을 정하고 PR에서 적용 여부를 확인했습니다.</p>
+        <p>설계 프로젝트에서는 교수님으로부터 문서마다 양식이 달라 전체 흐름이 매끄럽게 이어지지 않는다는 피드백을 받았습니다. 요구사항 내용이 달랐던 것이 아니라 같은 프로젝트의 산출물이 하나의 문서처럼 보이지 않는 문제였습니다. 팀원들과 공통 서식과 식별자 규칙을 정한 뒤 SRS·AM·SDD를 다시 정리했고 프로젝트에서 A+를 받았습니다.</p>
+        <p>반면 한 문제를 오래 붙잡는 편이라 개발과 관리 일정이 겹치면 다른 작업의 우선순위가 밀릴 때가 있습니다. 그래서 기능을 작은 단위로 나누고 담당자, 완료 기준과 검토 시점을 먼저 정합니다. Knowva에서는 이 방식으로 직접 개발하면서 팀 전체 PR 197건의 리뷰·병합과 팀 일정을 함께 관리했습니다.</p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
