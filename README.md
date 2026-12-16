@@ -102,7 +102,7 @@ Java/Spring 기반 웹 개발자를 목표로 학습하고 프로젝트를 쌓�
 | [응급전원협진망 (RECS)](https://recs.nemc.or.kr) | Java, Spring, MyBatis, JSP, Tibero, RabbitMQ | 의료기관 간 응급환자 전원 의뢰·원격협진 시스템. 응급도(KTAS) 등급과 의뢰 차수에 따른 전원 문자·팝업 알림 기능 개선을 담당하고 있습니다. |
 | [GH 기술평가 통합관리시스템 (GTEMS)](https://evaluation.gh.or.kr:8443/mainExt/mainExt.mn) | Java, Spring(전자정부프레임워크), MyBatis, JSP, PostgreSQL | 경기주택도시공사의 평가위원 관리·전자평가 시스템. 민간사업자공모 상대평가 점수표·확인서 개발과 설계공모 투표·집계 기능 개선을 담당하고 있습니다. |
 | [경기도 건설안전관리시스템 (GCSMS)](https://csm.gg.go.kr) | Java, Spring(전자정부프레임워크), MyBatis, JSP, PostgreSQL | 경기도 건설공사 정보·안전관리 업무 및 대민 서비스 시스템. 대민 Q&A 게시판 개발과 안전점검 집계·통계 기능 개선을 담당하고 있습니다. |
-| [Acorn E-Learning](https://github.com/hyunkyumlee/Acorn-E-Learning) | Java, Spring, MySQL | 에이콘 E-학습터 최종 프로젝트 레포지토리입니다. 팀장으로 기획, 설계, 구현, 배포 등 프로젝트 전반과 팀원들의 업무 분담을 담당했습니다. [시연 영상](https://youtu.be/8a7laRKY914?si=jjjwUVRdAbQLrE9Y)|
+| [Acorn E-Learning](https://github.com/hyunkyumlee/Acorn-E-Learning) | Java, Spring Boot, MySQL | 에이콘 E-학습터 최종 프로젝트 레포지토리입니다. 팀장으로 기획, 설계, 구현, 배포 등 프로젝트 전반과 팀원들의 업무 분담을 담당했습니다. [시연 영상](https://youtu.be/8a7laRKY914?si=jjjwUVRdAbQLrE9Y)|
 | [Managym](https://github.com/hyunkyumlee/managym) | Flutter, Firebase | 졸업작품 운동 앱. 팀장으로 PT 등록, 코칭, 채팅 등 운동 서비스 흐름을 구성했습니다. [발표 영상](https://youtu.be/eezuH4wDfOA?si=Q7UIiWDhBXQISogn)|
 | [StudyLog](https://github.com/SEUIL/acorncampus_studyLog) | Java, Servlet/JSP, Oracle, OpenAI API | 학습 기록 블로그 플랫폼. 댓글, 좋아요/싫어요, 신고 AJAX 흐름을 담당했습니다. |
 | [OOSASD](https://github.com/hyunkyumlee/OOSASD) | Java, UML, SRS/SDS | 엘리베이터형 자판기 시스템 요구사항 분석 및 객체지향 설계 문서화 프로젝트입니다. |
