@@ -1,6 +1,6 @@
 <div align="center">
 
-![Welcome Banner](https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,55:2563eb,100:16a34a&text=Lee%20Hyeon%20Gyeom&fontColor=ffffff&fontSize=44&fontAlign=50&fontAlignY=38&desc=Java%20%2F%20Spring%20Web%20Developer&descAlign=50&descAlignY=58&descSize=18)
+![Welcome Banner](./assets/banner.svg)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=600&size=24&duration=2600&pause=900&color=2563EB&center=true&vCenter=true&width=760&lines=Web+Developer;Java+%2F+Spring+%2F+Database;Build+reliable+service+flows)](https://git.io/typing-svg)
 

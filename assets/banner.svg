@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Lee Hyeon Gyeom - Java / Spring Web Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0.35">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="0.55" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#16a34a"/>
+    </linearGradient>
+    <clipPath id="bannerClip">
+      <path d="M0,0 H1200 V205 C1010,268 860,188 660,232 C460,276 260,198 0,252 Z"/>
+    </clipPath>
+    <clipPath id="imageClip">
+      <rect x="828" y="42" width="296" height="184" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bannerClip)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <circle cx="1080" cy="-40" r="190" fill="#ffffff" opacity="0.10"/>
+    <circle cx="120" cy="300" r="170" fill="#ffffff" opacity="0.08"/>
+    <circle cx="700" cy="20" r="90" fill="#ffffff" opacity="0.07"/>
+    <path d="M0,238 C260,182 460,262 660,218 C860,174 1010,254 1200,192 V300 H0 Z" fill="#ffffff" opacity="0.12"/>
+    <path d="M0,258 C260,206 460,282 660,240 C860,198 1010,272 1200,216 V300 H0 Z" fill="#ffffff" opacity="0.10"/>
+
+    <text x="78" y="116" font-family="'Segoe UI', 'Noto Sans KR', Arial, sans-serif" font-size="56" font-weight="700" fill="#ffffff">Lee Hyeon Gyeom</text>
+    <text x="80" y="160" font-family="'Segoe UI', 'Noto Sans KR', Arial, sans-serif" font-size="25" font-weight="500" fill="#dbeafe">Java / Spring Web Developer</text>
+
+    <rect x="80" y="184" width="470" height="38" rx="19" fill="#0f172a" opacity="0.38"/>
+    <text x="104" y="209" font-family="'Segoe UI', 'Noto Sans KR', Arial, sans-serif" font-size="17" fill="#ffffff">Backend · Database · Reliable service flows</text>
+
+    <!-- IMAGE_SLOT_START: 원하는 이미지로 바꾸려면 이 그룹 전체를 아래 한 줄로 교체하면 됩니다.
+         <image x="828" y="42" width="296" height="184" preserveAspectRatio="xMidYMid slice" clip-path="url(#imageClip)" href="data:image/png;base64,여기에_BASE64"/>
+         GitHub README에서는 SVG 안의 외부 이미지 주소가 차단되므로, 이미지는 base64로 내장해야 합니다. -->
+    <g>
+      <rect x="828" y="42" width="296" height="184" rx="20" fill="#0b1220" opacity="0.58"/>
+      <rect x="828" y="42" width="296" height="184" rx="20" fill="none" stroke="#ffffff" stroke-opacity="0.35"/>
+      <circle cx="856" cy="68" r="6" fill="#f87171"/>
+      <circle cx="878" cy="68" r="6" fill="#facc15"/>
+      <circle cx="900" cy="68" r="6" fill="#4ade80"/>
+      <text x="856" y="112" font-family="Consolas, 'Courier New', monospace" font-size="17" fill="#93c5fd">@RestController</text>
+      <text x="856" y="142" font-family="Consolas, 'Courier New', monospace" font-size="17"><tspan fill="#c084fc">class</tspan><tspan fill="#ffffff"> Developer {</tspan></text>
+      <text x="880" y="172" font-family="Consolas, 'Courier New', monospace" font-size="17"><tspan fill="#93c5fd">String</tspan><tspan fill="#ffffff"> stack = </tspan><tspan fill="#86efac">"Java"</tspan><tspan fill="#ffffff">;</tspan></text>
+      <text x="856" y="202" font-family="Consolas, 'Courier New', monospace" font-size="17" fill="#ffffff">}</text>
+    </g>
+    <!-- IMAGE_SLOT_END -->
+  </g>
+</svg>
